@@ -1,0 +1,130 @@
+/* 日系極簡・編輯雜誌風樣式 (暖米白底色 + 莫蘭迪紫識別色) */
+
+.theme-light {
+  --background-primary: #FAF8F4;
+  --background-primary-alt: #F3EFE8;
+  --background-secondary: #F4F0E8;
+  --background-secondary-alt: #EAE4D8;
+  --text-normal: #2E2B28;
+  --text-muted: #6E6760;
+  --text-accent: #6D5A8E;
+  --text-accent-hover: #534272;
+  --interactive-accent: #6D5A8E;
+  --interactive-accent-hover: #5A4878;
+  --background-modifier-border: #E5DED2;
+}
+
+.theme-dark {
+  --background-primary: #1E1D1B;
+  --background-primary-alt: #252320;
+  --background-secondary: #1A1917;
+  --text-normal: #E8E3DC;
+  --text-muted: #A39B91;
+  --text-accent: #B39DDB;
+  --interactive-accent: #8E7CC3;
+}
+
+/* 雜誌感字體與舒適行距 */
+body {
+  --font-text-theme: "Noto Sans TC", "PingFang TC", "Microsoft JhengHei", sans-serif;
+  --font-interface-theme: "Noto Sans TC", "PingFang TC", "Microsoft JhengHei", sans-serif;
+  --line-height-normal: 1.8;
+}
+
+/* 閱讀版面留白與標題層次 */
+.markdown-preview-view,
+.markdown-source-view.mod-cm6 .cm-scroller {
+  padding-top: 24px;
+}
+
+.markdown-rendered h1,
+.HyperMD-header-1 {
+  font-weight: 700;
+  letter-spacing: 0.03em;
+  border-bottom: 1px solid var(--background-modifier-border);
+  padding-bottom: 8px;
+  margin-bottom: 18px;
+}
+
+.markdown-rendered h2,
+.HyperMD-header-2 {
+  font-weight: 600;
+  color: var(--text-accent);
+  margin-top: 28px;
+}
+
+/* 一句話摘要引言卡片化 */
+.markdown-rendered blockquote {
+  background-color: var(--background-primary-alt);
+  border-left: 3px solid var(--interactive-accent);
+  border-radius: 0 8px 8px 0;
+  padding: 12px 16px;
+  margin: 16px 0;
+  color: var(--text-normal);
+}
+
+/* 標籤膠囊樣式 */
+a.tag {
+  background-color: rgba(109, 90, 142, 0.12);
+  color: var(--text-accent);
+  border-radius: 999px;
+  padding: 2px 10px;
+  font-size: 0.85em;
+  text-decoration: none;
+}
+
+/* 卡片牆表格美化（用於 INDEX 與首頁） */
+.markdown-rendered table {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0;
+  border-radius: 10px;
+  overflow: hidden;
+  border: 1px solid var(--background-modifier-border);
+  background: var(--background-primary);
+}
+
+.markdown-rendered th {
+  background-color: var(--background-primary-alt);
+  font-weight: 600;
+  padding: 10px 12px;
+}
+
+.markdown-rendered td {
+  padding: 10px 12px;
+  border-top: 1px solid var(--background-modifier-border);
+}
+
+/* 卡片網格區塊（首頁分類專欄） */
+.vault-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(210px, 1fr));
+  gap: 14px;
+  margin: 18px 0 26px 0;
+}
+
+.vault-card {
+  background: var(--background-primary-alt);
+  border: 1px solid var(--background-modifier-border);
+  border-radius: 12px;
+  padding: 16px 18px;
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.vault-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 18px rgba(46, 43, 40, 0.08);
+}
+
+.vault-card-title {
+  font-weight: 700;
+  font-size: 1.05em;
+  color: var(--text-accent);
+  margin-bottom: 6px;
+}
+
+.vault-card-desc {
+  font-size: 0.88em;
+  color: var(--text-muted);
+  line-height: 1.5;
+}
