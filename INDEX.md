@@ -9,3 +9,4 @@
 | 2026-12-21 | 00-Inbox | 未命名X貼文 | 待補全內容的X貼文 | #待補全 | 00-Inbox/20261221-2101-未命名X貼文.md | https://x.com/yeon__ing/status/2126273323776782794?a=1wI7nJvTPLFQJoU_LKU&s=20 |
 | 2026-12-21 | 01-設計與創作 | 角色與Q版娃娃插畫Prompt | 這是一組用於生成人類角色與其對應Q版絨毛娃娃的AI繪圖提示詞。 | #AI繪圖 #Prompt #插畫設計 #角色設定 | 01-設計與創作/20261221-2102-角色與Q版娃娃插畫Prompt.md | 本地剪貼簿 |
 | 2026-12-21 | 00-Inbox | Threads貼文補傳提醒 | 使用者僅提供 Threads 網址，系統無法自動抓取內容，需手動補傳截圖或文字。 | #Inbox #待處理 | 00-Inbox/20261221-2103-Threads貼文補傳提醒.md | https://www.threads.com/share/Hv3dJhm3D |
+| 2026-12-21 | 02-AI與工具教學 | AI求職面試攻略 | 領完年終想換工作別急著滑104，先將履歷交給AI找出適合職位 | #求職 #履歷 #AI應用 #轉職 | 02-AI與工具教學/20261221-2203-AI求職面試攻略.md | https://www.threads.com/@chia.hsun301/post/DhEasgygvfO |
