@@ -1,0 +1,15 @@
+# 系統暫存檔
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Obsidian 本機工作區狀態（避免家裡與公司電腦開啟分頁互相衝突）
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+.obsidian/graph.json
+.trash/
+
+# 安全防護：絕不提交任何金鑰或環境變數
+.env
+*.key
+*.pem
