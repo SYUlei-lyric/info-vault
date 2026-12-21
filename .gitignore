@@ -7,6 +7,8 @@ desktop.ini
 .obsidian/workspace.json
 .obsidian/workspace-mobile.json
 .obsidian/graph.json
+.obsidian/plugins/*/main.js
+.obsidian/plugins/*/styles.css
 .trash/
 
 # 安全防護：絕不提交任何金鑰或環境變數
