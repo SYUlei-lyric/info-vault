@@ -273,6 +273,25 @@ a.tag:hover {
   display: block;
 }
 
+/* 屬性區塊極簡化：隱藏 tags 以外的所有欄位、標題與新增按鈕（不影響底層資料與 AI 搜尋） */
+.metadata-container {
+  margin-bottom: 16px;
+  padding: 0;
+  border: none;
+  background: transparent;
+}
+.metadata-properties-heading,
+.metadata-add-button,
+.metadata-property:not([data-property-key="tags"]) {
+  display: none !important;
+}
+.metadata-property[data-property-key="tags"] {
+  padding: 4px 0;
+}
+.metadata-property[data-property-key="tags"] .metadata-property-key {
+  display: none !important;
+}
+
 /* 首頁儀表板（配合 cssclasses: dashboard，去除紫藍漸層，改為純色編輯風） */
 .dashboard .markdown-preview-sizer {
   max-width: 896px;
