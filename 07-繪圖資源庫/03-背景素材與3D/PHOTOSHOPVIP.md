@@ -5,7 +5,7 @@ sub_category: "03-背景素材與3D"
 language: "日"
 license: "免費"
 status: active
-url: "https://photoshopvip.net/freebies"
+url: "https://photoshopvip.net/category/freebies"
 source_credit: "@Aci 刺 繪圖資源整理"
 created: 2026-10-27
 tags:
@@ -28,4 +28,4 @@ tags:
 
 
 ## 原始來源
-- 主要連結：[PHOTOSHOPVIP（免費素材與設計資源）](https://photoshopvip.net/freebies)
+- 主要連結：[PHOTOSHOPVIP（免費素材與設計資源）](https://photoshopvip.net/category/freebies)
