@@ -19,6 +19,8 @@ tags:
 
 > **一句話摘要**：雨謙大大整理的 CLIP STUDIO PAINT 漸層對應色票分享。
 
+![[assets/20261222-154321-206-CSP漸層對應色票-雨謙.jpg]]
+
 ## 資源重點
 - **語言**：中
 - **授權／費用**：免費分享（使用前請仍依原站最新規範確認，勿二次轉發資源本體）
@@ -29,3 +31,4 @@ tags:
 
 ## 原始來源
 - 主要連結：[CSP 漸層對應色票整理（@雨謙大大）](https://www.facebook.com/yuqian88212/posts/pfbid02fnB9Ri9GxV2kRR3CduBjFyBopSq1DuvqVceArxJbbirNe98VuHC3R6STBRmf6zn8l)
+

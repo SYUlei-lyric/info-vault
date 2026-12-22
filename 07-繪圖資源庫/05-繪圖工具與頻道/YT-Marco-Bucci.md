@@ -20,6 +20,8 @@ tags:
 
 > **一句話摘要**：精闢講解繪畫基本理論與色彩光影，大推 10 Minutes to Better Painting 與環境光陰影兩部深度教學。
 
+![[assets/20261222-154321-086-YT-Marco-Bucci.jpg]]
+
 ## 資源重點
 - **語言**：英
 - **授權／費用**：免費觀看（使用前請仍依原站最新規範確認，勿二次轉發資源本體）
@@ -33,3 +35,4 @@ tags:
 - 相關連結：[10 Minutes to Better Painting](https://www.youtube.com/playlist?list=PLLmXZMqb_9sbNLM83NrM005vRQHw1yTKn)
 - 相關連結：[Ambient Occlusion (and Ambient Light)](https://youtu.be/7fLV5ezO64w)
 - 相關連結：[Understanding Shadow Colors (Part 2)](https://www.youtube.com/watch?v=gwLQ0cDb4cE&t=1s)
+

@@ -20,6 +20,8 @@ tags:
 
 > **一句話摘要**：含多人組合與團體照的姿勢參考圖（裸身為主），另附線上速寫練習工具。
 
+![[assets/20261222-154321-012-AdorkaStock.jpg]]
+
 ## 資源重點
 - **語言**：英
 - **授權／費用**：免費可描可商用（使用前請仍依原站最新規範確認，勿二次轉發資源本體）
@@ -32,3 +34,4 @@ tags:
 - 主要連結：[AdorkaStock](https://twitter.com/AdorkaStock)
 - 相關連結：[DeviantArt](https://www.deviantart.com/adorkastock)
 - 相關連結：[速寫練習工具](https://www.adorkastock.com/sketch/)
+

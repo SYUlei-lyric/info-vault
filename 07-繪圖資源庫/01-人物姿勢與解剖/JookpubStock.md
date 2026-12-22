@@ -20,6 +20,8 @@ tags:
 
 > **一句話摘要**：素人棚拍女性姿勢模特兒參考圖，以裸身為主，免費可描可商用。
 
+![[assets/20261222-154321-011-JookpubStock.jpg]]
+
 ## 資源重點
 - **語言**：英
 - **授權／費用**：免費可描可商用（使用前請仍依原站最新規範確認，勿二次轉發資源本體）
@@ -31,3 +33,4 @@ tags:
 ## 原始來源
 - 主要連結：[JookpubStock](https://twitter.com/JookpubStock)
 - 相關連結：[DeviantArt](https://www.deviantart.com/jookpubstock)
+

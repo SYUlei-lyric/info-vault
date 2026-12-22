@@ -20,6 +20,8 @@ tags:
 
 > **一句話摘要**：輸入真實地標即可顯示該場景，並可存為線稿、彩圖或 3D 模型作為背景參考。
 
+![[assets/20261222-154321-075-隨處勘景-rokehan.jpg]]
+
 ## 資源重點
 - **語言**：日
 - **授權／費用**：免費（使用前請仍依原站最新規範確認，勿二次轉發資源本體）
@@ -32,3 +34,4 @@ tags:
 - 主要連結：[隨處勘景（rokehan）](https://tools.oyasumi-gamedev.com/rokehan/)
 - 相關連結：[原PO 推特 @sharp_maker](https://x.com/sharp_maker)
 - 相關連結：[原PO 工具總站](https://oyasumi-gamedev.com/tools/)
+

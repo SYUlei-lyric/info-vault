@@ -18,6 +18,8 @@ tags:
 
 > **一句話摘要**：社群整理的 CLIP STUDIO PAINT ASSETS 上已下架刪除的素材備份資訊。
 
+![[assets/20261222-154321-060-Deleted-Assets-CSP.jpg]]
+
 ## 資源重點
 - **語言**：英
 - **授權／費用**：免費整理（使用前請仍依原站最新規範確認，勿二次轉發資源本體）
@@ -28,3 +30,4 @@ tags:
 
 ## 原始來源
 - 主要連結：[Deleted Assets（CSP 已刪除素材整理）](https://rentry.org/csp_deleted)
+

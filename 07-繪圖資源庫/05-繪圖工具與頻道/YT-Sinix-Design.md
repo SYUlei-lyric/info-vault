@@ -19,6 +19,8 @@ tags:
 
 > **一句話摘要**：推薦 Anatomy Quick Tips 系列，涵蓋各部位簡明解剖講解與上色應用。
 
+![[assets/20261222-154321-085-YT-Sinix-Design.jpg]]
+
 ## 資源重點
 - **語言**：英
 - **授權／費用**：免費觀看（使用前請仍依原站最新規範確認，勿二次轉發資源本體）
@@ -30,3 +32,4 @@ tags:
 ## 原始來源
 - 主要連結：[Sinix Design（YouTube）](https://www.youtube.com/user/sinixdesign)
 - 相關連結：[Anatomy Quick Tips 播放清單](https://www.youtube.com/playlist?list=PLflflDShjUKH4EfZyf0vuKEuqeqvlV0Qd)
+

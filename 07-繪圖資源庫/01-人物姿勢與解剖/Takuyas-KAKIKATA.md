@@ -18,6 +18,8 @@ tags:
 
 > **一句話摘要**：分享人物繪畫小技巧與常見錯誤解析。
 
+![[assets/20261222-154321-036-Takuyas-KAKIKATA.jpg]]
+
 ## 資源重點
 - **語言**：英
 - **授權／費用**：免費教學（使用前請仍依原站最新規範確認，勿二次轉發資源本體）
@@ -28,3 +30,4 @@ tags:
 
 ## 原始來源
 - 主要連結：[Takuya's KAKIKATA（推特）](https://twitter.com/takuya_kakikata)
+
