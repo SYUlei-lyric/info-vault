@@ -338,6 +338,7 @@ a.tag:hover {
     padding-left: 16px;
     padding-right: 16px;
     max-width: 100%;
+    width: 100%;
   }
   .dashboard h1 {
     font-size: 24px;
@@ -345,9 +346,20 @@ a.tag:hover {
     margin-bottom: 24px;
   }
   .markdown-rendered table {
-    display: block;
-    overflow-x: auto;
-    -webkit-overflow-scrolling: touch;
+    width: 100%;
+    max-width: 100%;
+    table-layout: fixed;
+    word-break: break-word;
+  }
+  .markdown-rendered th,
+  .markdown-rendered td {
+    padding: 8px;
+    font-size: 14px;
+  }
+  .markdown-rendered th:last-child,
+  .markdown-rendered td:last-child {
+    width: 88px;
+    white-space: nowrap;
   }
   .nav-folder-title,
   .nav-file-title,
