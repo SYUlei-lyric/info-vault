@@ -32,3 +32,5 @@
 | 2026-12-22 | 01-設計與創作 | セラ共通衣裝設定メモ | セラ共通衣裝設定圖三張：深藍長外套正側背、內層服裝、背面紅色星形圖案 | #彩虹社 #共通衣裝 #服裝設定 #セラ | 01-設計與創作/20261222-145143-セラ共通衣裝設定メモ.md | https://x.com/pineapple21729/status/2058488625969717402 |
 | 2026-12-22 | 01-設計與創作 | Photoshop逼真透明塑膠包裝效果教學 | PS 用 Blend If 做逼真透明塑膠包裝，餅乾包透明袋示範附 DON'T/DO 對照 | #Photoshop #透明效果 #BlendIf #修圖教學 | 01-設計與創作/20261222-150935-Photoshop逼真透明塑膠包裝效果教學.md | https://x.com/magicfonts/status/2052089744348135642 |
 | 2026-12-22 | 02-AI與工具教學 | Maket免費AI室內設計平面圖工具 | Maket 免費畫 2D 平面拉牆加房間，提示詞渲染 3D 室內圖 | #AI工具 #室內設計 #平面圖 #3D渲染 | 02-AI與工具教學/20261222-150944-Maket免費AI室內設計平面圖工具.md | https://x.com/Maketplans/status/2051708723287228787 |
+| 2026-12-22 | 01-設計與創作 | Illustrator日曆數字連番腳本技巧 | AI 做日曆用腳本把日期數字一次變連番 1–31，週日紅字 | #Illustrator #日曆製作 #連番數字 #腳本 | 01-設計與創作/20261222-151034-Illustrator日曆數字連番腳本技巧.md | https://x.com/dazy_kd/status/1998949609641521208 |
+| 2026-12-22 | 01-設計與創作 | GoogleFonts免費歐文字型推薦10選 | 免費歐文字型 10 選：Poppins、Montserrat、Playfair Display、CINZEL 等附風格 | #GoogleFonts #免費字型 #歐文字型 #字型推薦 | 01-設計與創作/20261222-151221-GoogleFonts免費歐文字型推薦10選.md | https://x.com/yuichirohonda_/status/1963376465602646476 |
