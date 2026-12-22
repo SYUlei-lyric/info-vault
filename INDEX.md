@@ -10,3 +10,10 @@
 | 2026-12-21 | 00-Inbox | Threads貼文補傳提醒 | 使用者僅提供 Threads 網址，系統無法自動抓取內容，需手動補傳截圖或文字。 | #Inbox #待處理 | 00-Inbox/20261221-2103-Threads貼文補傳提醒.md | https://www.threads.com/share/Hv3dJhm3D |
 | 2026-12-21 | 02-AI與工具教學 | AI求職面試攻略 | 領完年終想換工作別急著滑104，先將履歷交給AI找出適合職位 | #求職 #履歷 #AI應用 #轉職 | 02-AI與工具教學/20261221-2203-AI求職面試攻略.md | https://www.threads.com/@chia.hsun301/post/DhEasgygvfO |
 | 2026-12-21 | 01-設計與創作 | 金屬鐵盒小卡收納裝飾 | 利用金屬收納鐵盒搭配精美貼紙與立體裝飾，打造兼具質感與個人風格的小卡收納與展示盒。 | #手作 #收納 #追星 #裝飾 | 01-設計與創作/金屬鐵盒小卡收納裝飾 | https://drive.google.com/file/d/1nOjsjitSA-CDL0-3QERUXPffUdSsf3sp/view?usp=drivesdk |
+| 2026-12-22 | 05-知識與生活 | 求職AI使用指南 | 轉職前別盲目投遞，善用 6 個 AI 提問技巧來找方向、對照職缺與修改履歷。 | #求職 #AI工具 #轉職 | 05-知識與生活/求職AI使用指南 | https://www.threads.com/@chia.hsun301/post/DhEasgygvfO |
+| 2026-12-22 | 02-AI與工具教學 | 金字塔原理寫AI報告 | 只要在跟AI交代寫報告時加上金字塔原理，並配合5點結構規範，就能快速產出高品質且條理分明的報告。 | #AI技巧 #金字塔原理 #工作效率 | 02-AI與工具教學/金字塔原理寫AI報告 | https://www.threads.com/@aioldjoe/post/Dgl9vv6jZK7 |
+| 2026-12-22 | 03-行銷與商業 | 活動宣傳倒推時程表與宣傳策略 | 分享同一個活動宣傳至少6次的倒推時程表策略與提示詞，避免貼文被漏掉。 | #活動宣傳 #倒推時程表 | 03-行銷與商業/活動宣傳倒推時程表策略 | https://www.threads.com/@chia.hsun301/post/DgkSFwGD0HY |
+| 2026-12-22 | 02-AI與工具教學 | PandaBooth線上展示工具 | 作者分享花了兩週開發的線上模型展示小工具 PandaBooth | #PandaBooth #網頁工具 #同人展覽 #模型展示 | 02-AI與工具教學/PandaBooth線上展示工具 | https://www.threads.com/@pandapen.lalala/post/DghkGHeEnqS |
+| 2026-12-22 | 02-AI與工具教學 | 17個免費開源前端UIUX專案 | 推薦17個免費開源的UI/UX前端設計與規範開源專案，可直接提供給AI Agent提升前端產品質感。 | #AI #UIUX #ClaudeCode #開源 | 02-AI與工具教學/17個免費開源前端UIUX專案 | https://www.threads.com/@lawrenceteh_/post/DgZh8QHCAQH |
+| 2026-12-22 | 01-設計與創作 | 手作材料清單 | 提供串珠、皮革、布料與編織繩等各類DIY手作材料的實用店家清單。 | #手作 #串珠 #皮革 #DIY #飾品 | 01-設計與創作/手作材料清單 | https://www.threads.com/@youtools.xyz/post/Df4SvtSG2gA |
+| 2026-12-22 | 01-設計與創作 | 同人周邊製作與攤位資源 | 匯集同人場次攤位佈置模擬器、徽章、立牌與各式周邊製作廠商業者的實用資源懶人包。 | #同人周邊 #攤位佈置 #創作資源 | 01-設計與創作/同人周邊製作與攤位資源 | https://www.threads.com/@nanamiya_sakura/post/Dfl5xWqD8Hv |
