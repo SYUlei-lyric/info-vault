@@ -445,6 +445,42 @@
             },
             "viewMode": "editing"
           }
+        },
+        {
+          "uuid": "nt-btn-git-sync",
+          "icon": "refresh-cw",
+          "label": "立即同步",
+          "tooltip": "立即同步到 GitHub（Commit-and-sync）",
+          "hasCommand": false,
+          "inGallery": false,
+          "link": "",
+          "linkAttr": {
+            "commandCheck": false,
+            "commandId": "obsidian-git:push",
+            "hasVars": false,
+            "type": "command"
+          },
+          "visibility": {
+            "desktop": {
+              "components": [
+                "icon",
+                "label"
+              ]
+            },
+            "mobile": {
+              "components": [
+                "icon",
+                "label"
+              ]
+            },
+            "tablet": {
+              "components": [
+                "icon",
+                "label"
+              ]
+            },
+            "viewMode": "all"
+          }
         }
       ],
       "mobileStyles": [
