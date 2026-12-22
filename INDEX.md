@@ -19,3 +19,4 @@
 | 2026-12-22 | 01-設計與創作 | 同人周邊製作與攤位資源 | 匯集同人場次攤位佈置模擬器、徽章、立牌與各式周邊製作廠商業者的實用資源懶人包。 | #同人周邊 #攤位佈置 #創作資源 | 01-設計與創作/同人周邊製作與攤位資源 | https://www.threads.com/@nanamiya_sakura/post/Dfl5xWqD8Hv |
 | 2026-12-22 | 02-AI與工具教學 | 凱文大叔分享免費創作資源與清單 | 凱文大叔在 Threads 分享了兩個實用的免費創作資源與開發者專案儲存庫。 | #免費資源 #創作性資源 #資源目錄 | 02-AI與工具教學/free-creative-assets | https://www.threads.com/@cai.chengkai/post/DhO3Fm7Dppg |
 | 2026-12-22 | 02-AI與工具教學 | Free for Creators 創作者免費素材與授權資訊清單 | 為影片創作者與設計師打造的互動式免費資源與授權條款查詢目錄。 | #免費資源 #創作者素材 #授權條款 #開源工具 | 02-AI與工具教學/free-for-creators | https://skyzhao1223.github.io/free-for-creators/#lang=zh |
+| 2026-12-22 | 設計與創作 | Adobe Fonts日文字型Neokuro | Adobe Fonts 全新推出的日文字型 Neokuro 已正式開放使用，非常適合製作應援小物，但漢字支援有限。 | #AdobeFonts #字型 #日文字型 #應援小物 | 01-設計與創作/20261222-111732-AdobeFonts日文字型Neokuro.md | https://www.threads.com/@chung.chenwei/post/DfZ_pBoDwNj |
