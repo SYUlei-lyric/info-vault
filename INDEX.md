@@ -10,3 +10,4 @@
 | 2026-12-21 | 00-Inbox | Threads貼文補傳提醒 | 使用者僅提供 Threads 網址，系統無法自動抓取內容，需手動補傳截圖或文字。 | #Inbox #待處理 | 00-Inbox/20261221-2103-Threads貼文補傳提醒.md | https://www.threads.com/share/Hv3dJhm3D |
 | 2026-12-21 | 02-AI與工具教學 | AI求職面試攻略 | 領完年終想換工作別急著滑104，先將履歷交給AI找出適合職位 | #求職 #履歷 #AI應用 #轉職 | 02-AI與工具教學/20261221-2203-AI求職面試攻略.md | https://www.threads.com/@chia.hsun301/post/DhEasgygvfO |
 | 2026-12-21 | 01-設計與創作 | 金屬鐵盒小卡收納裝飾 | 利用金屬收納鐵盒搭配精美貼紙與立體裝飾，打造兼具質感與個人風格的小卡收納與展示盒。 | #手作 #收納 #追星 #裝飾 | 01-設計與創作/金屬鐵盒小卡收納裝飾 | https://drive.google.com/file/d/1nOjsjitSA-CDL0-3QERUXPffUdSsf3sp/view?usp=drivesdk |
+| 2026-12-22 | 05-知識與生活 | 求職AI使用指南 | 轉職前別盲目投遞，善用 6 個 AI 提問技巧來找方向、對照職缺與修改履歷。 | #求職 #AI工具 #轉職 | 05-知識與生活/求職AI使用指南 | https://www.threads.com/@chia.hsun301/post/DhEasgygvfO |
