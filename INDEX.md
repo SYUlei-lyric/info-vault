@@ -27,3 +27,4 @@
 | 2026-12-22 | 00-Inbox | Threads AI 繪圖指令 Prompt 分享（待補截圖） | Jennifer (@jenniferzhao08) 在 Threads 分享的 AI 指令 Prompt，因頁面限制僅抓到開頭，需補傳截圖。 | #Inbox #待處理 #Prompt | 00-Inbox/20261222-135506-ThreadsPrompt待補.md | https://www.threads.com/@jenniferzhao08/post/DhMhbwAnoT0 |
 | 2026-12-22 | 01-設計與創作 | 上下對照海報Prompt | 這是一組用於生成時尚雜誌風格的上下對照攝影海報提示詞，結合了巨型文字鏤空與主體破框效果。 | #AI繪圖 #Prompt #平面設計 #海報設計 | 01-設計與創作/20261222-140027-上下對照海報Prompt.md | 本地剪貼簿 |
 | 2026-12-22 | 02-AI與工具教學 | Muse爵士諜報搭檔OP影片Prompt配布 | 角色插畫加配布Prompt丟給Muse生成爵士諜報電影風搭檔OP動畫，Prompt本體在note。 | #Muse #AI影片 #Prompt #動畫OP #爵士諜報 | 02-AI與工具教學/20261222-141642-Muse爵士諜報搭檔OP影片Prompt.md | https://x.com/saba_To_poro/status/2134285893473300546 |
+| 2026-12-22 | 02-AI與工具教學 | AI文字動效開源庫8選 | 8 個讓 AI 做出高級文字動效的開源庫清單（GSAP、react-bits、magicui 等），下次做網頁或字卡直接丟給 AI | #AI工具 #文字動效 #開源庫 #前端動畫 #GitHub | 02-AI與工具教學/20261222-142408-AI文字動效開源庫8選.md | https://x.com/awe0_io/status/2134542691224727647 |
