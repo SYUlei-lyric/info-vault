@@ -3,5 +3,8 @@
   "obsidian-style-settings",
   "obsidian-icon-folder",
   "homepage",
-  "dataview"
+  "dataview",
+  "note-toolbar",
+  "table-editor-obsidian",
+  "cmenu-plugin"
 ]
