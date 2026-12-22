@@ -14,10 +14,6 @@
 | 2026-10-27 | 07-繪圖資源庫/01-人物姿勢與解剖 | mangapose（Pixiv） | 3D 人物模型的動作姿勢參考圖片。 | #繪圖 #人物姿勢 #3D模型 #免費 | 07-繪圖資源庫/01-人物姿勢與解剖/mangapose.md | https://www.pixiv.net/users/41492778 |
 | 2026-10-27 | 07-繪圖資源庫/01-人物姿勢與解剖 | 男子ポーズドットコム | 以男性姿勢為主的圖集，提供免費與付費版本，可商用。 | #繪圖 #人物姿勢 #男性姿勢 #可商用 | 07-繪圖資源庫/01-人物姿勢與解剖/男子ポーズドットコム.md | https://boysposecom.gumroad.com/ |
 | 2026-10-27 | 07-繪圖資源庫/01-人物姿勢與解剖 | らぶきゃら！ | 有穿衣服（制服、和服等）的 360 度人物姿勢參考圖庫。 | #繪圖 #人物姿勢 #制服 #和服 #免費 | 07-繪圖資源庫/01-人物姿勢與解剖/らぶきゃら.md | https://lovechara.work/ |
-| 2026-10-27 | 07-繪圖資源庫/01-人物姿勢與解剖 | Human anatomy for artist | 付費真人解剖與姿勢圖庫，可依年紀、性別、姿勢種類篩選。 | #繪圖 #人物姿勢 #人體解剖 #照片圖庫 #付費 | 07-繪圖資源庫/01-人物姿勢與解剖/Human-anatomy-for-artist.md | https://www.human-anatomy-for-artist.com/ |
-| 2026-10-27 | 07-繪圖資源庫/01-人物姿勢與解剖 | Photo reference for comic artists | 漫畫家用真人姿勢參考圖庫，可依年紀、性別、姿勢種類篩選。 | #繪圖 #人物姿勢 #漫畫參考 #照片圖庫 #付費 | 07-繪圖資源庫/01-人物姿勢與解剖/Photo-reference-for-comic-artists.md | https://www.photo-reference-for-comic-artists.com/ |
-| 2026-10-27 | 07-繪圖資源庫/01-人物姿勢與解剖 | 3d.sk Human photo references | 面向 3D 美術與遊戲開發者的真人多角度身體照片圖庫，可篩選年紀、性別與姿勢。 | #繪圖 #人物姿勢 #人體解剖 #照片圖庫 #付費 | 07-繪圖資源庫/01-人物姿勢與解剖/3d-sk-Human-photo-references.md | https://www.3d.sk/photo_sets/search/query//thumb/small/standard/1/premium/1/category-2006/3D%20Cleaned%20Raw%20Bodies/page/1 |
-| 2026-10-27 | 07-繪圖資源庫/01-人物姿勢與解剖 | Female anatomy for artists | 女性多角度姿勢與解剖照片圖庫，可依年紀與姿勢種類篩選。 | #繪圖 #人物姿勢 #女性姿勢 #人體解剖 #付費 | 07-繪圖資源庫/01-人物姿勢與解剖/Female-anatomy-for-artists.md | https://www.female-anatomy-for-artist.com/photo_sets/search/query//thumb/small/standard/1/premium/1/category-89/Multi%20angle%20poses/page/1 |
 | 2026-10-27 | 07-繪圖資源庫/01-人物姿勢與解剖 | JookpubStock | 素人棚拍女性姿勢模特兒參考圖，以裸身為主，免費可描可商用。 | #繪圖 #人物姿勢 #女性姿勢 #棚拍參考 #免費可商用 | 07-繪圖資源庫/01-人物姿勢與解剖/JookpubStock.md | https://twitter.com/JookpubStock |
 | 2026-10-27 | 07-繪圖資源庫/01-人物姿勢與解剖 | AdorkaStock | 含多人組合與團體照的姿勢參考圖（裸身為主），另附線上速寫練習工具。 | #繪圖 #人物姿勢 #多人互動 #速寫練習 #免費可商用 | 07-繪圖資源庫/01-人物姿勢與解剖/AdorkaStock.md | https://twitter.com/AdorkaStock |
 | 2026-10-27 | 07-繪圖資源庫/01-人物姿勢與解剖 | Null-Entity | 素人棚拍男性姿勢模特兒參考圖，以裸身為主，免費可描可商用。 | #繪圖 #人物姿勢 #男性姿勢 #棚拍參考 #免費可商用 | 07-繪圖資源庫/01-人物姿勢與解剖/Null-Entity.md | https://twitter.com/NullEntityStock |
@@ -48,7 +44,6 @@
 | 2026-10-27 | 07-繪圖資源庫/01-人物姿勢與解剖 | @spaniforce（韓推動作構圖模板） | 韓文推特動作構圖模板帳號，使用前請確認原作者標註與非商用規範。 | #繪圖 #構圖模板 #動作模板 #非商用 | 07-繪圖資源庫/01-人物姿勢與解剖/模板-spaniforce.md | https://twitter.com/spaniforce |
 | 2026-10-27 | 07-繪圖資源庫/01-人物姿勢與解剖 | @withpa_（韓推動作構圖模板） | 韓文推特動作構圖模板帳號，使用前請確認原作者標註與非商用規範。 | #繪圖 #構圖模板 #動作模板 #非商用 | 07-繪圖資源庫/01-人物姿勢與解剖/模板-withpa_.md | https://twitter.com/withpa_ |
 | 2026-10-27 | 07-繪圖資源庫/01-人物姿勢與解剖 | KawaiiSensei@絵のレシピ動画（推特） | 以短片形式分享人物繪畫小技巧與常見錯誤解析。 | #繪圖 #人物教學 #常見錯誤 #短片教學 | 07-繪圖資源庫/01-人物姿勢與解剖/KawaiiSensei.md | https://twitter.com/KawaiiSensei_jp |
-| 2026-10-27 | 07-繪圖資源庫/01-人物姿勢與解剖 | 下田人物速寫本（下田健太郎） | 下田健太郎老師免費發布的人物速寫技巧與教學文章。 | #繪圖 #人物教學 #速寫技巧 | 07-繪圖資源庫/01-人物姿勢與解剖/下田人物速寫本.md | https://note.com/asobizukuri |
 | 2026-10-27 | 07-繪圖資源庫/01-人物姿勢與解剖 | Takuya's KAKIKATA（推特） | 分享人物繪畫小技巧與常見錯誤解析。 | #繪圖 #人物教學 #常見錯誤 | 07-繪圖資源庫/01-人物姿勢與解剖/Takuyas-KAKIKATA.md | https://twitter.com/takuya_kakikata |
 | 2026-10-27 | 07-繪圖資源庫/01-人物姿勢與解剖 | 漫画素材工房（人體解剖與小技巧） | 人體解剖分析與人物繪畫小技巧，另提供英文版推特與 YouTube 頻道。 | #繪圖 #人體解剖 #人物教學 | 07-繪圖資源庫/01-人物姿勢與解剖/漫画素材工房.md | https://twitter.com/Manga_Materials |
 | 2026-10-27 | 07-繪圖資源庫/01-人物姿勢與解剖 | 타코작가 @taco1704（人體繪畫技巧） | 分享人體繪畫小技巧與注意事項，台灣亦有出版繁中書籍。 | #繪圖 #人體解剖 #人物教學 | 07-繪圖資源庫/01-人物姿勢與解剖/taco1704.md | https://twitter.com/taco1704 |
@@ -77,12 +72,11 @@
 | 2026-10-27 | 07-繪圖資源庫/03-背景素材與3D | 台灣數位模型庫（TDAL） | 收錄台灣著名歷史建築物與文物的 3D 數位模型庫。 | #繪圖 #3D模型 #台灣建築 #背景素材 | 07-繪圖資源庫/03-背景素材與3D/台灣數位模型庫.md | https://tdal.tw/ |
 | 2026-10-27 | 07-繪圖資源庫/03-背景素材與3D | Poly Haven | 免費高品質 3D 物件、材質與 HDRI 資源，3D 模型可直接線上預覽旋轉。 | #繪圖 #3D模型 #材質貼圖 #免費可商用 | 07-繪圖資源庫/03-背景素材與3D/Poly-Haven.md | https://polyhaven.com/ |
 | 2026-10-27 | 07-繪圖資源庫/03-背景素材與3D | Plaid Maker（格紋產生器） | 線上自訂格紋產生器，也可直接使用其他創作者做好的格紋。 | #繪圖 #格紋 #花紋素材 #線上工具 #免費 | 07-繪圖資源庫/03-背景素材與3D/Plaid-Maker.md | https://www.plaidmaker.com/make/#colors=FFFFFF&twill=1x1&x_mirror=0&x_str=1x1&y_mirror=0&y_str= |
-| 2026-10-27 | 07-繪圖資源庫/03-背景素材與3D | Tartan Maker（蘇格蘭紋產生器） | 線上蘇格蘭格紋產生器，也有社群做好的紋樣可選用。 | #繪圖 #格紋 #花紋素材 #線上工具 #免費 | 07-繪圖資源庫/03-背景素材與3D/Tartan-Maker.md | http://www.tartanmaker.com/ |
 | 2026-10-27 | 07-繪圖資源庫/03-背景素材與3D | textures.com（2D/3D 材質庫） | 提供 3D 與 2D 材質貼圖資源，適合建築設計、剪影與繪圖貼圖，下載需登入帳號。 | #繪圖 #材質貼圖 #3D模型 #背景素材 | 07-繪圖資源庫/03-背景素材與3D/textures-com.md | https://www.textures.com/library |
 | 2026-10-27 | 07-繪圖資源庫/03-背景素材與3D | @duzulek（去背 PNG 素材） | DeviantArt 創作者分享的各類去背 PNG 素材，含植物、動物、雪、火焰等。 | #繪圖 #PNG素材 #特效素材 #植物動物 | 07-繪圖資源庫/03-背景素材與3D/duzulek.md | https://www.deviantart.com/duzulek |
 | 2026-10-27 | 07-繪圖資源庫/03-背景素材與3D | @くろま 免費素材（FANBOX） | 提供筆刷與圖樣素材等免費下載，另有付費素材。 | #繪圖 #筆刷 #圖樣素材 | 07-繪圖資源庫/03-背景素材與3D/くろま免費素材.md | https://chroma.fanbox.cc/tags/%E3%83%95%E3%83%AA%E3%83%BC%E7%B4%A0%E6%9D%90 |
 | 2026-10-27 | 07-繪圖資源庫/03-背景素材與3D | FBRUSHES（Photoshop 免費筆刷） | 收集大量 Photoshop 免費筆刷下載的素材網站。 | #繪圖 #筆刷 #Photoshop #免費 | 07-繪圖資源庫/03-背景素材與3D/FBRUSHES.md | https://fbrushes.com/ |
-| 2026-10-27 | 07-繪圖資源庫/03-背景素材與3D | PHOTOSHOPVIP（免費素材與設計資源） | 偏向平面設計與繪圖素材，收錄大量免費字型、PS 筆刷、設計素材與工具整理文章。 | #繪圖 #筆刷 #設計素材 #字型 | 07-繪圖資源庫/03-背景素材與3D/PHOTOSHOPVIP.md | https://photoshopvip.net/freebies |
+| 2026-10-27 | 07-繪圖資源庫/03-背景素材與3D | PHOTOSHOPVIP（免費素材與設計資源） | 偏向平面設計與繪圖素材，收錄大量免費字型、PS 筆刷、設計素材與工具整理文章。 | #繪圖 #筆刷 #設計素材 #字型 | 07-繪圖資源庫/03-背景素材與3D/PHOTOSHOPVIP.md | https://photoshopvip.net/category/freebies |
 | 2026-10-27 | 07-繪圖資源庫/03-背景素材與3D | CSP 愛用素材整理（@雨謙大大） | 雨謙大大整理分享的個人愛用 CLIP STUDIO PAINT 素材清單。 | #繪圖 #CSP素材 #筆刷 #中文推薦 | 07-繪圖資源庫/03-背景素材與3D/CSP愛用素材整理-雨謙.md | https://www.facebook.com/yuqian88212/posts/pfbid0M4r39ar6QzuyXzdbJA7FU7yAYJoWDqw2Hrd4XXXjU2UVqwhoaA5auxRgnFurmmtel |
 | 2026-10-27 | 07-繪圖資源庫/03-背景素材與3D | Deleted Assets（CSP 已刪除素材整理） | 社群整理的 CLIP STUDIO PAINT ASSETS 上已下架刪除的素材備份資訊。 | #繪圖 #CSP素材 #素材備份 | 07-繪圖資源庫/03-背景素材與3D/Deleted-Assets-CSP.md | https://rentry.org/csp_deleted |
 | 2026-10-27 | 07-繪圖資源庫/04-透視建築與CSP教學 | 透視廚（@BOSS翎 透視教學） | @BOSS翎 大大專放透視相關知識與 Tips 的噗浪帳號，另有完整透視噗集中串。 | #繪圖 #透視 #場景 #中文教學 | 07-繪圖資源庫/04-透視建築與CSP教學/透視廚-BOSS翎.md | https://www.plurk.com/Ling_Z |
@@ -116,7 +110,7 @@
 | 2026-10-27 | 07-繪圖資源庫/05-繪圖工具與頻道 | 效果線．網點產生器（koukasen） | 線上製作漫畫效果線與網點的輔助工具。 | #繪圖 #漫畫工具 #效果線 #網點 #線上工具 | 07-繪圖資源庫/05-繪圖工具與頻道/效果線網點產生器-koukasen.md | https://tools.oyasumi-gamedev.com/koukasen/ |
 | 2026-10-27 | 07-繪圖資源庫/05-繪圖工具與頻道 | 轉轉路米斯（角色頭型 3D 一致性工具） | 匯入角色的臉來調整頭型比例並匯出 3D 檔，協助作畫時維持角色臉型一致性。 | #繪圖 #頭部 #3D工具 #角色一致性 #線上工具 | 07-繪圖資源庫/05-繪圖工具與頻道/轉轉路米斯-loomis-head.md | https://nebu-apps.nebu5963.workers.dev/loomis-head/ |
 | 2026-10-27 | 07-繪圖資源庫/05-繪圖工具與頻道 | Settei Dreams（動畫設定集圖庫） | 收錄大量日本動畫美術公式與人物設定集資料（請注意版權規範，僅供學習研究）。 | #繪圖 #動畫設定集 #角色設計 #參考資料 | 07-繪圖資源庫/05-繪圖工具與頻道/Settei-Dreams.md | https://setteidreams.net/ |
-| 2026-10-27 | 07-繪圖資源庫/05-繪圖工具與頻道 | 齋藤直葵插圖頻道（YouTube） | 分享繪畫小技巧、構圖、配色、經營心法與心路歷程，多有中文字幕（翻譯準確度約 7～8 成）。 | #繪圖 #YouTube頻道 #構圖配色 #營運心法 | 07-繪圖資源庫/05-繪圖工具與頻道/YT-齋藤直葵.md | https://www.youtube.com/@saitonaoki2 |
+| 2026-10-27 | 07-繪圖資源庫/05-繪圖工具與頻道 | 齋藤直葵插圖頻道2（YouTube） | 分享繪畫小技巧、構圖、配色、經營心法與心路歷程，多有中文字幕（翻譯準確度約 7～8 成）。 | #繪圖 #YouTube頻道 #構圖配色 #營運心法 | 07-繪圖資源庫/05-繪圖工具與頻道/YT-齋藤直葵.md | https://www.youtube.com/@saitonaoki2 |
 | 2026-10-27 | 07-繪圖資源庫/05-繪圖工具與頻道 | Sinix Design（YouTube） | 推薦 Anatomy Quick Tips 系列，涵蓋各部位簡明解剖講解與上色應用。 | #繪圖 #YouTube頻道 #人體解剖 #上色教學 | 07-繪圖資源庫/05-繪圖工具與頻道/YT-Sinix-Design.md | https://www.youtube.com/user/sinixdesign |
 | 2026-10-27 | 07-繪圖資源庫/05-繪圖工具與頻道 | Marco Bucci（YouTube） | 精闢講解繪畫基本理論與色彩光影，大推 10 Minutes to Better Painting 與環境光陰影兩部深度教學。 | #繪圖 #YouTube頻道 #色彩學 #光影陰影 #大推 | 07-繪圖資源庫/05-繪圖工具與頻道/YT-Marco-Bucci.md | https://www.youtube.com/user/marcobucci/videos |
 | 2026-10-27 | 07-繪圖資源庫/05-繪圖工具與頻道 | Proko（YouTube） | 部分影片含中文字幕，主打專業人體各部位解剖講解與藝術家訪談分享。 | #繪圖 #YouTube頻道 #人體解剖 | 07-繪圖資源庫/05-繪圖工具與頻道/YT-Proko.md | https://www.youtube.com/c/ProkoTV/videos |
@@ -133,3 +127,4 @@
 | 2026-12-22 | 07-繪圖資源庫/人物姿勢與解剖 | 人體比例與側臉畫法筆記まとめ | 全身頭身比例、側臉五官位置、不同畫風側臉比例不變原則三張筆記 | #人體比例 #側臉畫法 #頭身比 #繪圖教學 | 07-繪圖資源庫/20261222-142426-人體比例與側臉畫法筆記まとめ.md | https://x.com/kusunoki_shima/status/2099776202521428261 |
 | 2026-12-22 | 07-繪圖資源庫/色彩與配色 | 頭部光影練習動態參考 | 黑底灰頭光影練習影片，光源移動時明暗面形狀變化 | #光影練習 #頭部打光 #明暗面 #繪圖參考 | 07-繪圖資源庫/20261222-142542-頭部光影練習動態參考.md | https://x.com/pbdesigntricks/status/2062153964641017901 |
 | 2026-12-22 | 07-繪圖資源庫/人物姿勢與解剖 | 湯姆霍蘭德動態姿勢速寫參考 | 湯姆霍蘭德棚拍動態照四張：躍起、伸手向鏡頭、單腳抬膝、低伏蹲姿，速寫用 | #動態姿勢 #速寫參考 #跳躍姿勢 #蹲姿 | 07-繪圖資源庫/20261222-142456-湯姆霍蘭德動態姿勢速寫參考.md | https://x.com/hraniu_/status/2098653045819338898 |
+| 2026-12-22 | 07-繪圖資源庫/色彩與配色 | 正面與側面頭像打光教學 | 正臉/側臉打光陰影形狀對照教學影片 | #頭部打光 #明暗面 #正臉側臉 #上陰影教學 | 07-繪圖資源庫/20261222-145258-正面與側面頭像打光教學.md | https://x.com/BetterLandingCo/status/2056840558027391270 |
