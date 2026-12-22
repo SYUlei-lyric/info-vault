@@ -201,7 +201,7 @@ button.mod-warning {
 /* Callout 圓角與語意色 */
 .callout {
   border-radius: 12px;
-  padding: 16px 20px;
+  padding: 16px 24px;
   margin: 16px 0 24px 0;
   border: 1px solid #E3D7C3;
   background-color: #F5EFE3;

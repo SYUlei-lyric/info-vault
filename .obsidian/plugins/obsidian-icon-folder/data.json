@@ -2,15 +2,15 @@
   "settings": {
     "migrated": 6,
     "iconPacksPath": ".obsidian/icons",
-    "fontSize": 15,
+    "fontSize": 16,
     "emojiStyle": "native",
-    "iconColor": null,
+    "iconColor": "#63584A",
     "recentlyUsedIcons": [],
     "recentlyUsedIconsSize": 5,
     "rules": [],
     "extraMargin": {
       "top": 0,
-      "right": 4,
+      "right": 8,
       "bottom": 0,
       "left": 0
     },
@@ -28,12 +28,12 @@
     "debugMode": false,
     "useInternalPlugins": false
   },
-  "00-Inbox": "📥",
-  "01-設計與創作": "🖌️",
-  "02-AI與工具教學": "🤖",
-  "03-行銷與商業": "📣",
-  "04-場次與活動資訊": "📅",
-  "05-知識與生活": "📖",
-  "06-靈感待研究": "💡",
-  "99-System": "⚙️"
+  "00-Inbox": "LiInbox",
+  "01-設計與創作": "LiPaintbrush",
+  "02-AI與工具教學": "LiBot",
+  "03-行銷與商業": "LiMegaphone",
+  "04-場次與活動資訊": "LiCalendar",
+  "05-知識與生活": "LiBookOpen",
+  "06-靈感待研究": "LiLightbulb",
+  "99-System": "LiSettings"
 }
