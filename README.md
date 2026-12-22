@@ -14,8 +14,7 @@
 - `99-System/`：分類字典與標準筆記模板
 - `INDEX.md`：輕量總表（供 LINE 機器人進行模糊語意搜尋）
 
-## AI 編輯保護規則
-
-1. 每篇筆記內的 `## 個人筆記` 區塊由本人撰寫，AI 永遠不得覆寫或刪除。
-2. 遇到登入牆抓不到原文時，不可捏造摘要；先存連結並標記 `capture_status: "manual_required"`。
-3. 本倉庫僅保存純文字 Markdown；圖片與影片原檔存放於個人 Google Drive 專屬資料夾。
+> [!warning] AI 編輯保護規則
+> 1. 每篇筆記內的 `## 個人筆記` 區塊由本人撰寫，AI 永遠不得覆寫或刪除。
+> 2. 遇到登入牆抓不到原文時，不可捏造摘要；先存連結並標記 `capture_status: "manual_required"`。
+> 3. 本倉庫僅保存純文字 Markdown；圖片與影片原檔存放於個人 Google Drive 專屬資料夾。

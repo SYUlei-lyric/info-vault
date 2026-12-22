@@ -1,9 +1,10 @@
 {
   "theme": "moonstone",
+  "cssTheme": "Minimal",
   "enabledCssSnippets": [
     "warm-editorial"
   ],
   "showRibbon": true,
-  "interfaceFontFamily": "Noto Sans TC",
-  "textFontFamily": "Noto Serif TC"
+  "interfaceFontFamily": "",
+  "textFontFamily": ""
 }
