@@ -1,7 +1,9 @@
 {
   "theme": "moonstone",
   "enabledCssSnippets": [
-    "editorial-cards"
+    "warm-editorial"
   ],
-  "showRibbon": true
+  "showRibbon": true,
+  "interfaceFontFamily": "Noto Sans TC",
+  "textFontFamily": "Noto Serif TC"
 }

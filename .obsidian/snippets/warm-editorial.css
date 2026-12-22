@@ -1,0 +1,73 @@
+/* warm-editorial: info-vault 暖米白編輯風 */
+.theme-light {
+  --background-primary: #FAF6EF;
+  --background-primary-alt: #F5EFE3;
+  --background-secondary: #F5EFE3;
+  --background-secondary-alt: #EFE4D0;
+  --background-modifier-border: #E3D7C3;
+  --text-normal: #33302A;
+  --text-muted: #8A7A5F;
+  --text-faint: #B09A78;
+  --text-accent: #303960;
+  --interactive-accent: #303960;
+  --h1-color: #303960;
+  --h2-color: #6B5D8F;
+  --h3-color: #8A6D45;
+  --font-text-theme: "Noto Serif TC", "PMingLiU", serif;
+  --font-interface-theme: "Noto Sans TC", "Microsoft JhengHei", sans-serif;
+  --radius-s: 8px;
+  --radius-m: 12px;
+  --radius-l: 16px;
+}
+/* 標題襯線 + 字距 */
+.markdown-rendered h1, .markdown-rendered h2 {
+  font-family: "Noto Serif TC", serif;
+  letter-spacing: .04em;
+}
+.markdown-rendered h1 { border-bottom: 1px solid #E3D7C3; padding-bottom: .3em; }
+/* 內文行高與寬度 */
+.markdown-rendered { line-height: 1.85; }
+.markdown-source-view.mod-cm6 .cm-content,
+.markdown-preview-view .markdown-preview-sizer { max-width: 760px; margin: 0 auto; }
+/* 左側檔案樹 */
+.nav-folder-title, .nav-file-title { border-radius: 8px; font-size: 13.5px; }
+.nav-folder-title:hover, .nav-file-title:hover { background: #EFE4D0; }
+.nav-file-title.is-active { background: #F8E3D8; color: #303960; }
+/* 資料夾顏色點（依資料夾名稱開頭） */
+.nav-folder-title[data-path^="00-"] .nav-folder-title-content::before,
+.nav-folder-title[data-path^="01-"] .nav-folder-title-content::before,
+.nav-folder-title[data-path^="02-"] .nav-folder-title-content::before,
+.nav-folder-title[data-path^="03-"] .nav-folder-title-content::before,
+.nav-folder-title[data-path^="04-"] .nav-folder-title-content::before,
+.nav-folder-title[data-path^="05-"] .nav-folder-title-content::before,
+.nav-folder-title[data-path^="06-"] .nav-folder-title-content::before,
+.nav-folder-title[data-path^="99-"] .nav-folder-title-content::before {
+  content: ""; display: inline-block; width: 9px; height: 9px;
+  border-radius: 3px; margin-right: 7px; vertical-align: baseline;
+}
+.nav-folder-title[data-path^="00-"] .nav-folder-title-content::before { background: #C9B8A3; }
+.nav-folder-title[data-path^="01-"] .nav-folder-title-content::before { background: #F0A868; }
+.nav-folder-title[data-path^="02-"] .nav-folder-title-content::before { background: #7A9CC6; }
+.nav-folder-title[data-path^="03-"] .nav-folder-title-content::before { background: #A8C69F; }
+.nav-folder-title[data-path^="04-"] .nav-folder-title-content::before { background: #D98CB3; }
+.nav-folder-title[data-path^="05-"] .nav-folder-title-content::before { background: #8FC1B5; }
+.nav-folder-title[data-path^="06-"] .nav-folder-title-content::before { background: #B8A6D9; }
+.nav-folder-title[data-path^="99-"] .nav-folder-title-content::before { background: #9A9186; }
+/* Callout 圓角 */
+.callout { border-radius: 12px; }
+/* 標籤膠囊 */
+.tag {
+  background: #F3E6D3; color: #8A6D45; border-radius: 999px;
+  padding: 1px 9px; font-size: .85em; text-decoration: none;
+}
+/* 表格柔和邊框 */
+.markdown-rendered table { border-collapse: separate; border-spacing: 0; }
+.markdown-rendered th { background: #F5EFE3; color: #303960; }
+.markdown-rendered td, .markdown-rendered th { border-color: #E3D7C3; }
+/* 首頁卡片（配合 cssclasses: dashboard） */
+.dashboard .markdown-preview-sizer { max-width: 900px; }
+.dashboard h1 {
+  background: linear-gradient(120deg, #303960, #7A6A9E 55%, #F8B195);
+  color: #fff; border: none; border-radius: 14px;
+  padding: 26px 22px 18px; font-size: 1.7em;
+}
