@@ -1,0 +1,52 @@
+filters:
+  and:
+    - file.inFolder("07-繪圖資源庫")
+    - file.ext == "md"
+    - status != "dead"
+properties:
+  title:
+    displayName: 資源名稱
+  sub_category:
+    displayName: 子分類
+  license:
+    displayName: 授權／費用
+  language:
+    displayName: 語言
+  tags:
+    displayName: 標籤
+  url:
+    displayName: 網站連結
+views:
+  - type: table
+    name: 全部繪圖資源
+    order:
+      - sub_category
+      - title
+      - license
+      - language
+      - tags
+      - url
+  - type: table
+    name: 免費可商用精選
+    filters:
+      and:
+        - license.contains("免費")
+        - license.contains("商用")
+    order:
+      - sub_category
+      - title
+      - language
+      - tags
+      - url
+  - type: table
+    name: 3D 與光影工具
+    filters:
+      or:
+        - tags.contains("3D模型")
+        - tags.contains("3D工具")
+        - tags.contains("光影")
+    order:
+      - sub_category
+      - title
+      - license
+      - url

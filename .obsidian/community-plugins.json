@@ -1,3 +1,10 @@
 [
-  "obsidian-git"
+  "obsidian-git",
+  "obsidian-style-settings",
+  "obsidian-icon-folder",
+  "homepage",
+  "dataview",
+  "note-toolbar",
+  "table-editor-obsidian",
+  "cmenu-plugin"
 ]

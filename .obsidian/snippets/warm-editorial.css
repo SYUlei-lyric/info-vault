@@ -1,0 +1,396 @@
+/* warm-editorial: info-vault 日系極簡編輯風（符合 WCAG AA 與 4/8px 間距規範） */
+.theme-light {
+  /* === 1. 色彩系統：6 個有彩色（1 主色 + 2 輔色 + 3 語意色）+ 暖色中性灰階 === */
+  --color-primary: #303960;       /* 主色：深藍 */
+  --color-accent-peach: #F8B195;  /* 輔色 1：粉橘 */
+  --color-accent-amber: #FAC970;  /* 輔色 2：暖黃 */
+  --color-semantic-success: #2E6F40; /* 語意成功：森綠 (5.63:1) */
+  --color-semantic-warning: #8A530F; /* 語意警告：琥珀 (5.86:1) */
+  --color-semantic-error: #A83232;   /* 語意錯誤：磚紅 (6.15:1) */
+
+  /* 暖色中性灰階（不用純黑 #000 與純白 #FFF） */
+  --background-primary: #FAF6EF;
+  --background-primary-alt: #F5EFE3;
+  --background-secondary: #F5EFE3;
+  --background-secondary-alt: #EFE4D0;
+  --background-modifier-border: #E3D7C3;
+  --text-normal: #33302A;         /* 正文深炭灰 (12.21:1) */
+  --text-muted: #63584A;          /* 輔助說明 (6.44:1) */
+  --text-faint: #6E6254;          /* 次要標註 (5.51:1) */
+  --text-accent: #303960;         /* 連結與強調 (10.37:1) */
+  --text-accent-hover: #303960;
+  --interactive-accent: #303960;
+  --interactive-accent-hover: #303960;
+  --text-on-accent: #FAF6EF;      /* 深藍底上的暖白字 (10.37:1) */
+
+  /* 語意色對應 Obsidian 變數 */
+  --color-green: #2E6F40;
+  --color-yellow: #8A530F;
+  --color-orange: #8A530F;
+  --color-red: #A83232;
+
+  /* 標題顏色：主色 + 正文色 + 語意琥珀（皆 >= 5.8:1） */
+  --h1-color: #303960;
+  --h2-color: #303960;
+  --h3-color: #8A530F;
+
+  /* === 2. 字級階梯（5 級：28 / 22 / 18 / 16 / 14px，級距 >= 2px） === */
+  --font-text-theme: "Noto Serif TC", "PMingLiU", serif;
+  --font-interface-theme: "Noto Sans TC", "Microsoft JhengHei", sans-serif;
+  --font-text-size: 16px;
+  --font-ui-small: 14px;
+  --font-ui-medium: 14px;
+  --h1-size: 28px;
+  --h2-size: 22px;
+  --h3-size: 18px;
+  --h4-size: 16px;
+  --h1-weight: 700;
+  --h2-weight: 700;
+  --h3-weight: 600;
+  --line-height-normal: 1.75;     /* 介於 1.5–1.8 */
+
+  /* === 3. 圓角階梯（8 / 12 / 16px） === */
+  --radius-s: 8px;
+  --radius-m: 12px;
+  --radius-l: 16px;
+
+  /* === 4. 單層一致陰影 === */
+  --editorial-shadow: 0 2px 8px rgba(51, 48, 42, 0.06);
+}
+
+/* 標題層級（字級 + 粗細 + 顏色三重區分，左對齊） */
+.markdown-rendered h1,
+.markdown-rendered h2,
+.markdown-rendered h3 {
+  font-family: "Noto Serif TC", "PMingLiU", serif;
+  letter-spacing: 0.04em;
+  text-align: left;
+}
+.markdown-rendered h1 {
+  font-size: 28px;
+  font-weight: 700;
+  line-height: 1.35;
+  color: #303960;
+  border-bottom: 1px solid #E3D7C3;
+  padding-bottom: 12px;
+  margin-top: 0;
+  margin-bottom: 24px;
+}
+.markdown-rendered h2 {
+  font-size: 22px;
+  font-weight: 700;
+  line-height: 1.4;
+  color: #303960;
+  margin-top: 32px;
+  margin-bottom: 16px;
+}
+.markdown-rendered h3 {
+  font-size: 18px;
+  font-weight: 600;
+  line-height: 1.45;
+  color: #8A530F;
+  margin-top: 24px;
+  margin-bottom: 12px;
+}
+
+/* 內文行高與行寬（16px 下 640px 約 38–40 個中文字） */
+.markdown-rendered {
+  font-size: 16px;
+  line-height: 1.75;
+  color: #33302A;
+  text-align: left;
+}
+.markdown-source-view.mod-cm6 .cm-content,
+.markdown-preview-view .markdown-preview-sizer {
+  max-width: 640px;
+  margin: 0 auto;
+  padding-left: 16px;
+  padding-right: 16px;
+  box-sizing: border-box;
+}
+
+/* 連結可點識別性與鍵盤 Focus 狀態 */
+.markdown-rendered a,
+.markdown-rendered .internal-link {
+  color: #303960;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+  text-decoration-thickness: 1px;
+  transition: background-color 0.15s ease;
+}
+.markdown-rendered a:hover,
+.markdown-rendered .internal-link:hover {
+  background-color: #EFE4D0;
+  border-radius: 4px;
+}
+a:focus-visible,
+button:focus-visible,
+.nav-folder-title:focus-visible,
+.nav-file-title:focus-visible {
+  outline: 2px solid #303960;
+  outline-offset: 2px;
+  border-radius: 8px;
+}
+
+/* 按鈕一致性 */
+button.mod-cta {
+  background-color: #303960;
+  color: #FAF6EF;
+  border-radius: 8px;
+  padding: 8px 16px;
+  min-height: 44px;
+  font-size: 14px;
+  font-weight: 600;
+}
+button.mod-warning {
+  background-color: #A83232;
+  color: #FAF6EF;
+  border-radius: 8px;
+  padding: 8px 16px;
+  min-height: 44px;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+/* 左側檔案樹（全 4/8px 間距與 14px 字級） */
+.nav-folder-title,
+.nav-file-title {
+  border-radius: 8px;
+  font-size: 14px;
+  line-height: 1.5;
+  padding: 8px 12px;
+  margin-bottom: 4px;
+  color: #33302A;
+}
+.nav-folder-title:hover,
+.nav-file-title:hover {
+  background: #EFE4D0;
+}
+.nav-file-title.is-active {
+  background: #F8E3D8;
+  color: #303960;
+  font-weight: 600;
+}
+
+/* 資料夾顏色點（嚴格沿用全站 6 色 + 2 中性灰，8x8px + 8px 間距） */
+.nav-folder-title[data-path^="00-"] .nav-folder-title-content::before,
+.nav-folder-title[data-path^="01-"] .nav-folder-title-content::before,
+.nav-folder-title[data-path^="02-"] .nav-folder-title-content::before,
+.nav-folder-title[data-path^="03-"] .nav-folder-title-content::before,
+.nav-folder-title[data-path^="04-"] .nav-folder-title-content::before,
+.nav-folder-title[data-path^="05-"] .nav-folder-title-content::before,
+.nav-folder-title[data-path^="06-"] .nav-folder-title-content::before,
+.nav-folder-title[data-path^="99-"] .nav-folder-title-content::before {
+  content: "";
+  display: inline-block;
+  width: 8px;
+  height: 8px;
+  border-radius: 999px;
+  margin-right: 8px;
+  vertical-align: middle;
+}
+.nav-folder-title[data-path^="00-"] .nav-folder-title-content::before { background: #6E6254; }
+.nav-folder-title[data-path^="01-"] .nav-folder-title-content::before { background: #F8B195; }
+.nav-folder-title[data-path^="02-"] .nav-folder-title-content::before { background: #303960; }
+.nav-folder-title[data-path^="03-"] .nav-folder-title-content::before { background: #FAC970; }
+.nav-folder-title[data-path^="04-"] .nav-folder-title-content::before { background: #A83232; }
+.nav-folder-title[data-path^="05-"] .nav-folder-title-content::before { background: #2E6F40; }
+.nav-folder-title[data-path^="06-"] .nav-folder-title-content::before { background: #8A530F; }
+.nav-folder-title[data-path^="99-"] .nav-folder-title-content::before { background: #63584A; }
+
+/* Callout 圓角與語意色 */
+.callout {
+  border-radius: 12px;
+  padding: 16px 24px;
+  margin: 16px 0 24px 0;
+  border: 1px solid #E3D7C3;
+  background-color: #F5EFE3;
+}
+.callout[data-callout="warning"] {
+  border-left: 4px solid #8A530F;
+}
+.callout[data-callout="tip"] {
+  border-left: 4px solid #2E6F40;
+}
+.callout[data-callout="danger"],
+.callout[data-callout="error"] {
+  border-left: 4px solid #A83232;
+}
+
+/* 標籤膠囊（對比度 8.87:1，14px 字級，4/12px 內距） */
+.tag,
+a.tag {
+  display: inline-block;
+  background: #EFE4D0;
+  color: #303960;
+  border-radius: 999px;
+  padding: 4px 12px;
+  font-size: 14px;
+  line-height: 1.4;
+  text-decoration: none;
+  margin-right: 4px;
+  margin-bottom: 4px;
+}
+.tag:hover,
+a.tag:hover {
+  background: #E3D7C3;
+}
+
+/* 表格柔和邊框（無巢狀卡片，8/12px 內距） */
+.markdown-rendered table {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0;
+  border: 1px solid #E3D7C3;
+  border-radius: 12px;
+  overflow: hidden;
+  margin: 16px 0 24px 0;
+  font-size: 14px;
+}
+.markdown-rendered th {
+  background: #F5EFE3;
+  color: #303960;
+  font-weight: 600;
+  text-align: left;
+  padding: 12px 16px;
+  border-bottom: 1px solid #E3D7C3;
+}
+.markdown-rendered td {
+  padding: 12px 16px;
+  border-bottom: 1px solid #E3D7C3;
+  color: #33302A;
+  vertical-align: top;
+}
+.markdown-rendered tr:last-child td {
+  border-bottom: none;
+}
+
+/* 圖片比例穩定，避免載入跳動 */
+.markdown-rendered img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 12px;
+  display: block;
+}
+
+/* 屬性區塊極簡化：隱藏 tags 以外的所有欄位、標題與新增按鈕（不影響底層資料與 AI 搜尋） */
+.metadata-container {
+  margin-bottom: 16px;
+  padding: 0;
+  border: none;
+  background: transparent;
+}
+.metadata-properties-heading,
+.metadata-add-button,
+.metadata-property:not([data-property-key="tags"]) {
+  display: none !important;
+}
+.metadata-property[data-property-key="tags"] {
+  padding: 4px 0;
+}
+.metadata-property[data-property-key="tags"] .metadata-property-key {
+  display: none !important;
+}
+
+/* 首頁儀表板（配合 cssclasses: dashboard，去除紫藍漸層，改為純色編輯風） */
+.dashboard .markdown-preview-sizer {
+  max-width: 896px;
+}
+.dashboard h1 {
+  background: #303960;
+  color: #FAF6EF;
+  border: none;
+  border-left: 8px solid #F8B195;
+  border-radius: 12px;
+  padding: 24px 24px 24px 24px;
+  font-size: 28px;
+  margin-bottom: 32px;
+  box-shadow: var(--editorial-shadow);
+}
+.dashboard ul {
+  padding-left: 0;
+  list-style: none;
+}
+.dashboard ul li {
+  padding: 8px 0;
+  margin-bottom: 4px;
+  border-bottom: 1px solid #EFE4D0;
+}
+.dashboard ul li:last-child {
+  border-bottom: none;
+}
+
+/* 原首頁網格（單欄→多欄響應式，無多餘陰影與套框） */
+.vault-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 16px;
+  margin: 16px 0 32px 0;
+}
+@media (min-width: 768px) {
+  .vault-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+.vault-card {
+  background: #F5EFE3;
+  border: 1px solid #E3D7C3;
+  border-radius: 12px;
+  padding: 16px;
+}
+.vault-card-title {
+  font-weight: 700;
+  font-size: 16px;
+  color: #303960;
+  margin-bottom: 8px;
+}
+.vault-card-desc {
+  font-size: 14px;
+  color: #63584A;
+  line-height: 1.6;
+}
+
+/* 手機響應式（Mobile-first 原則：左右至少 16px、觸控目標 >= 44px、不出現水平捲軸） */
+@media (max-width: 768px) {
+  .markdown-source-view.mod-cm6 .cm-content,
+  .markdown-preview-view .markdown-preview-sizer {
+    padding-left: 16px;
+    padding-right: 16px;
+    max-width: 100%;
+    width: 100%;
+  }
+  .dashboard h1 {
+    font-size: 24px;
+    padding: 16px;
+    margin-bottom: 24px;
+  }
+  .markdown-rendered table {
+    width: 100%;
+    max-width: 100%;
+    table-layout: fixed;
+    word-break: break-word;
+  }
+  .markdown-rendered th,
+  .markdown-rendered td {
+    padding: 8px;
+    font-size: 14px;
+  }
+  .markdown-rendered th:last-child,
+  .markdown-rendered td:last-child {
+    width: 88px;
+    white-space: nowrap;
+  }
+  .nav-folder-title,
+  .nav-file-title,
+  .dashboard ul li a {
+    min-height: 44px;
+    display: inline-flex;
+    align-items: center;
+    padding-top: 8px;
+    padding-bottom: 8px;
+  }
+  .dashboard ul li {
+    padding: 4px 0;
+    margin-bottom: 8px;
+  }
+}

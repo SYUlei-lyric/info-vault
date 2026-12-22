@@ -1,0 +1,513 @@
+{
+  "debugEnabled": false,
+  "defaultToolbar": "info-vault-editor-toolbar",
+  "editorMenuAsToolbar": false,
+  "editorMenuToolbar": null,
+  "emptyViewToolbar": null,
+  "export": {
+    "includeIcons": true,
+    "replaceVars": true,
+    "useDataEls": true,
+    "useIds": true
+  },
+  "folderMappings": [],
+  "icon": "circle-ellipsis",
+  "keepPropsState": false,
+  "lockCallouts": false,
+  "obsidianUiVisibility": {},
+  "onboarding": {
+    "startup-help-view": true
+  },
+  "ribbon": [],
+  "rules": [],
+  "scriptingEnabled": false,
+  "showLaunchpad": false,
+  "showToolbarIn": {
+    "audio": false,
+    "bases": false,
+    "canvas": false,
+    "image": false,
+    "kanban": false,
+    "pdf": false,
+    "video": false
+  },
+  "showToolbarInFileMenu": false,
+  "showToolbarInOther": "",
+  "showWhatsNew": false,
+  "textToolbar": null,
+  "textToolbarOnKeyboard": true,
+  "toolbarProp": "notetoolbar",
+  "toolbars": [
+    {
+      "uuid": "info-vault-editor-toolbar",
+      "name": "格式編輯工具列",
+      "commandPosition": "float",
+      "customClasses": "",
+      "defaultItem": null,
+      "defaultStyles": [
+        "border",
+        "sticky"
+      ],
+      "hasCommand": false,
+      "items": [
+        {
+          "uuid": "nt-btn-heading",
+          "icon": "heading-2",
+          "label": "標題",
+          "tooltip": "切換標題",
+          "hasCommand": false,
+          "inGallery": false,
+          "link": "",
+          "linkAttr": {
+            "commandCheck": false,
+            "commandId": "editor:set-heading",
+            "hasVars": false,
+            "type": "command"
+          },
+          "visibility": {
+            "desktop": {
+              "components": [
+                "icon"
+              ]
+            },
+            "mobile": {
+              "components": [
+                "icon"
+              ]
+            },
+            "tablet": {
+              "components": [
+                "icon"
+              ]
+            },
+            "viewMode": "editing"
+          }
+        },
+        {
+          "uuid": "nt-btn-bold",
+          "icon": "bold",
+          "label": "粗體",
+          "tooltip": "粗體",
+          "hasCommand": false,
+          "inGallery": false,
+          "link": "",
+          "linkAttr": {
+            "commandCheck": false,
+            "commandId": "editor:toggle-bold",
+            "hasVars": false,
+            "type": "command"
+          },
+          "visibility": {
+            "desktop": {
+              "components": [
+                "icon"
+              ]
+            },
+            "mobile": {
+              "components": [
+                "icon"
+              ]
+            },
+            "tablet": {
+              "components": [
+                "icon"
+              ]
+            },
+            "viewMode": "editing"
+          }
+        },
+        {
+          "uuid": "nt-btn-italic",
+          "icon": "italic",
+          "label": "斜體",
+          "tooltip": "斜體",
+          "hasCommand": false,
+          "inGallery": false,
+          "link": "",
+          "linkAttr": {
+            "commandCheck": false,
+            "commandId": "editor:toggle-italics",
+            "hasVars": false,
+            "type": "command"
+          },
+          "visibility": {
+            "desktop": {
+              "components": [
+                "icon"
+              ]
+            },
+            "mobile": {
+              "components": [
+                "icon"
+              ]
+            },
+            "tablet": {
+              "components": [
+                "icon"
+              ]
+            },
+            "viewMode": "editing"
+          }
+        },
+        {
+          "uuid": "nt-btn-strike",
+          "icon": "strikethrough",
+          "label": "刪除線",
+          "tooltip": "刪除線",
+          "hasCommand": false,
+          "inGallery": false,
+          "link": "",
+          "linkAttr": {
+            "commandCheck": false,
+            "commandId": "editor:toggle-strikethrough",
+            "hasVars": false,
+            "type": "command"
+          },
+          "visibility": {
+            "desktop": {
+              "components": [
+                "icon"
+              ]
+            },
+            "mobile": {
+              "components": [
+                "icon"
+              ]
+            },
+            "tablet": {
+              "components": [
+                "icon"
+              ]
+            },
+            "viewMode": "editing"
+          }
+        },
+        {
+          "uuid": "nt-btn-list",
+          "icon": "list",
+          "label": "清單",
+          "tooltip": "項目清單",
+          "hasCommand": false,
+          "inGallery": false,
+          "link": "",
+          "linkAttr": {
+            "commandCheck": false,
+            "commandId": "editor:toggle-bullet-list",
+            "hasVars": false,
+            "type": "command"
+          },
+          "visibility": {
+            "desktop": {
+              "components": [
+                "icon"
+              ]
+            },
+            "mobile": {
+              "components": [
+                "icon"
+              ]
+            },
+            "tablet": {
+              "components": [
+                "icon"
+              ]
+            },
+            "viewMode": "editing"
+          }
+        },
+        {
+          "uuid": "nt-btn-todo",
+          "icon": "check-square",
+          "label": "待辦",
+          "tooltip": "待辦核取方塊",
+          "hasCommand": false,
+          "inGallery": false,
+          "link": "",
+          "linkAttr": {
+            "commandCheck": false,
+            "commandId": "editor:toggle-checklist-status",
+            "hasVars": false,
+            "type": "command"
+          },
+          "visibility": {
+            "desktop": {
+              "components": [
+                "icon"
+              ]
+            },
+            "mobile": {
+              "components": [
+                "icon"
+              ]
+            },
+            "tablet": {
+              "components": [
+                "icon"
+              ]
+            },
+            "viewMode": "editing"
+          }
+        },
+        {
+          "uuid": "nt-btn-quote",
+          "icon": "quote",
+          "label": "引用",
+          "tooltip": "引用區塊",
+          "hasCommand": false,
+          "inGallery": false,
+          "link": "",
+          "linkAttr": {
+            "commandCheck": false,
+            "commandId": "editor:toggle-blockquote",
+            "hasVars": false,
+            "type": "command"
+          },
+          "visibility": {
+            "desktop": {
+              "components": [
+                "icon"
+              ]
+            },
+            "mobile": {
+              "components": [
+                "icon"
+              ]
+            },
+            "tablet": {
+              "components": [
+                "icon"
+              ]
+            },
+            "viewMode": "editing"
+          }
+        },
+        {
+          "uuid": "nt-btn-link",
+          "icon": "link",
+          "label": "連結",
+          "tooltip": "插入連結",
+          "hasCommand": false,
+          "inGallery": false,
+          "link": "",
+          "linkAttr": {
+            "commandCheck": false,
+            "commandId": "editor:insert-link",
+            "hasVars": false,
+            "type": "command"
+          },
+          "visibility": {
+            "desktop": {
+              "components": [
+                "icon"
+              ]
+            },
+            "mobile": {
+              "components": [
+                "icon"
+              ]
+            },
+            "tablet": {
+              "components": [
+                "icon"
+              ]
+            },
+            "viewMode": "editing"
+          }
+        },
+        {
+          "uuid": "nt-btn-image",
+          "icon": "image",
+          "label": "圖片",
+          "tooltip": "插入圖片／附件",
+          "hasCommand": false,
+          "inGallery": false,
+          "link": "",
+          "linkAttr": {
+            "commandCheck": false,
+            "commandId": "editor:attach-file",
+            "hasVars": false,
+            "type": "command"
+          },
+          "visibility": {
+            "desktop": {
+              "components": [
+                "icon"
+              ]
+            },
+            "mobile": {
+              "components": [
+                "icon"
+              ]
+            },
+            "tablet": {
+              "components": [
+                "icon"
+              ]
+            },
+            "viewMode": "editing"
+          }
+        },
+        {
+          "uuid": "nt-btn-table",
+          "icon": "table",
+          "label": "表格",
+          "tooltip": "插入表格",
+          "hasCommand": false,
+          "inGallery": false,
+          "link": "",
+          "linkAttr": {
+            "commandCheck": false,
+            "commandId": "editor:insert-table",
+            "hasVars": false,
+            "type": "command"
+          },
+          "visibility": {
+            "desktop": {
+              "components": [
+                "icon"
+              ]
+            },
+            "mobile": {
+              "components": [
+                "icon"
+              ]
+            },
+            "tablet": {
+              "components": [
+                "icon"
+              ]
+            },
+            "viewMode": "editing"
+          }
+        },
+        {
+          "uuid": "nt-btn-callout",
+          "icon": "message-square-quote",
+          "label": "Callout",
+          "tooltip": "插入 Callout 提示框",
+          "hasCommand": false,
+          "inGallery": false,
+          "link": "",
+          "linkAttr": {
+            "commandCheck": false,
+            "commandId": "editor:insert-callout",
+            "hasVars": false,
+            "type": "command"
+          },
+          "visibility": {
+            "desktop": {
+              "components": [
+                "icon"
+              ]
+            },
+            "mobile": {
+              "components": [
+                "icon"
+              ]
+            },
+            "tablet": {
+              "components": [
+                "icon"
+              ]
+            },
+            "viewMode": "editing"
+          }
+        },
+        {
+          "uuid": "nt-btn-hr",
+          "icon": "minus",
+          "label": "分隔線",
+          "tooltip": "插入分隔線",
+          "hasCommand": false,
+          "inGallery": false,
+          "link": "",
+          "linkAttr": {
+            "commandCheck": false,
+            "commandId": "editor:insert-horizontal-rule",
+            "hasVars": false,
+            "type": "command"
+          },
+          "visibility": {
+            "desktop": {
+              "components": [
+                "icon"
+              ]
+            },
+            "mobile": {
+              "components": [
+                "icon"
+              ]
+            },
+            "tablet": {
+              "components": [
+                "icon"
+              ]
+            },
+            "viewMode": "editing"
+          }
+        },
+        {
+          "uuid": "nt-btn-git-sync",
+          "icon": "refresh-cw",
+          "label": "立即同步",
+          "tooltip": "立即同步到 GitHub（Commit-and-sync）",
+          "hasCommand": false,
+          "inGallery": false,
+          "link": "",
+          "linkAttr": {
+            "commandCheck": false,
+            "commandId": "obsidian-git:push",
+            "hasVars": false,
+            "type": "command"
+          },
+          "visibility": {
+            "desktop": {
+              "components": [
+                "icon",
+                "label"
+              ]
+            },
+            "mobile": {
+              "components": [
+                "icon",
+                "label"
+              ]
+            },
+            "tablet": {
+              "components": [
+                "icon",
+                "label"
+              ]
+            },
+            "viewMode": "all"
+          }
+        }
+      ],
+      "mobileStyles": [
+        "border",
+        "sticky"
+      ],
+      "position": {
+        "desktop": {
+          "allViews": {
+            "position": "top"
+          }
+        },
+        "mobile": {
+          "allViews": {
+            "position": "top"
+          }
+        },
+        "tablet": {
+          "allViews": {
+            "position": "top"
+          }
+        }
+      },
+      "updated": "2026-12-22T06:35:00.000Z"
+    }
+  ],
+  "version": 20260812.1,
+  "webviewerToolbar": null,
+  "whatsnew_version": "1.36"
+}

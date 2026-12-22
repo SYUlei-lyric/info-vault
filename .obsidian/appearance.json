@@ -1,7 +1,12 @@
 {
   "theme": "moonstone",
+  "cssTheme": "Minimal",
   "enabledCssSnippets": [
-    "editorial-cards"
+    "warm-editorial"
   ],
-  "showRibbon": true
+  "showRibbon": true,
+  "interfaceFontFamily": "",
+  "textFontFamily": "",
+  "accentColor": "#796a95",
+  "baseFontSizeAction": true
 }
