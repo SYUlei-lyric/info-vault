@@ -27,6 +27,7 @@ tags:
 
 ## 個人筆記
 
-
+## 操作／介面截圖
+![[Pasted image 20261222134703.png]]
 ## 原始來源
 - 主要連結：[煮付 Nitsuke（推特）](https://twitter.com/Nitsuke_Plague)
