@@ -16,3 +16,4 @@
 | 2026-12-22 | 02-AI與工具教學 | PandaBooth線上展示工具 | 作者分享花了兩週開發的線上模型展示小工具 PandaBooth | #PandaBooth #網頁工具 #同人展覽 #模型展示 | 02-AI與工具教學/PandaBooth線上展示工具 | https://www.threads.com/@pandapen.lalala/post/DghkGHeEnqS |
 | 2026-12-22 | 02-AI與工具教學 | 17個免費開源前端UIUX專案 | 推薦17個免費開源的UI/UX前端設計與規範開源專案，可直接提供給AI Agent提升前端產品質感。 | #AI #UIUX #ClaudeCode #開源 | 02-AI與工具教學/17個免費開源前端UIUX專案 | https://www.threads.com/@lawrenceteh_/post/DgZh8QHCAQH |
 | 2026-12-22 | 01-設計與創作 | 手作材料清單 | 提供串珠、皮革、布料與編織繩等各類DIY手作材料的實用店家清單。 | #手作 #串珠 #皮革 #DIY #飾品 | 01-設計與創作/手作材料清單 | https://www.threads.com/@youtools.xyz/post/Df4SvtSG2gA |
+| 2026-12-22 | 01-設計與創作 | 同人周邊製作與攤位資源 | 匯集同人場次攤位佈置模擬器、徽章、立牌與各式周邊製作廠商業者的實用資源懶人包。 | #同人周邊 #攤位佈置 #創作資源 | 01-設計與創作/同人周邊製作與攤位資源 | https://www.threads.com/@nanamiya_sakura/post/Dfl5xWqD8Hv |
