@@ -4,7 +4,7 @@ category: 07-繪圖資源庫
 sub_category: "03-背景素材與3D"
 language: "英"
 license: "免費"
-status: active
+status: broken
 url: "http://www.tartanmaker.com/"
 source_credit: "@Aci 刺 繪圖資源整理"
 created: 2026-10-27
@@ -27,6 +27,8 @@ tags:
 
 ## 操作／介面截圖
 ![[tartan-plaid-maker.png]]
+
+> [!warning] 2026-12-22 查證：網站目前回 PHP Fatal error，工具無法使用，暫標 broken（未刪除，待站方修復）。
 
 ## 個人筆記
 
