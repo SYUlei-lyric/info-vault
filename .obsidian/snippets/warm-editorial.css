@@ -180,6 +180,7 @@ button.mod-warning {
 .nav-folder-title[data-path^="04-"] .nav-folder-title-content::before,
 .nav-folder-title[data-path^="05-"] .nav-folder-title-content::before,
 .nav-folder-title[data-path^="06-"] .nav-folder-title-content::before,
+.nav-folder-title[data-path^="07-"] .nav-folder-title-content::before,
 .nav-folder-title[data-path^="99-"] .nav-folder-title-content::before {
   content: "";
   display: inline-block;
@@ -196,6 +197,7 @@ button.mod-warning {
 .nav-folder-title[data-path^="04-"] .nav-folder-title-content::before { background: #A83232; }
 .nav-folder-title[data-path^="05-"] .nav-folder-title-content::before { background: #2E6F40; }
 .nav-folder-title[data-path^="06-"] .nav-folder-title-content::before { background: #8A530F; }
+.nav-folder-title[data-path^="07-"] .nav-folder-title-content::before { background: #7C5C87; }
 .nav-folder-title[data-path^="99-"] .nav-folder-title-content::before { background: #63584A; }
 
 /* Callout 圓角與語意色 */
