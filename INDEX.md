@@ -25,3 +25,4 @@
 | 2026-12-22 | 01-設計與創作 | らぶきゃら繪圖素材網站 | 專為喜愛角色創作的創作者提供插畫與漫畫製作所需的實用圖片、旋轉ポーズ與繪圖素材網站。 | #繪圖素材 #插畫創作 #角色設定 #網頁資源 | 01-設計與創作/20261222-115442-らぶきゃら繪圖素材網站.md | https://lovechara.work |
 | 2026-12-22 | 03-行銷與商業 | MVP創業實踐 | 點子想了半年不敢開始一定要看MVP，不要再準備了先拿出去賣賣看。 | #創業 #MVP #行銷策略 #商業思維 | 03-行銷與商業/20261222-135003-MVP創業實踐.md | https://www.threads.com/@mocoo.lee/post/DhNAwe4RN_G |
 | 2026-12-22 | 00-Inbox | Threads AI 繪圖指令 Prompt 分享（待補截圖） | Jennifer (@jenniferzhao08) 在 Threads 分享的 AI 指令 Prompt，因頁面限制僅抓到開頭，需補傳截圖。 | #Inbox #待處理 #Prompt | 00-Inbox/20261222-135506-ThreadsPrompt待補.md | https://www.threads.com/@jenniferzhao08/post/DhMhbwAnoT0 |
+| 2026-12-22 | 01-設計與創作 | 上下對照海報Prompt | 這是一組用於生成時尚雜誌風格的上下對照攝影海報提示詞，結合了巨型文字鏤空與主體破框效果。 | #AI繪圖 #Prompt #平面設計 #海報設計 | 01-設計與創作/20261222-140027-上下對照海報Prompt.md | 本地剪貼簿 |
