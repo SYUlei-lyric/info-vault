@@ -13,3 +13,4 @@
 | 2026-12-22 | 05-知識與生活 | 求職AI使用指南 | 轉職前別盲目投遞，善用 6 個 AI 提問技巧來找方向、對照職缺與修改履歷。 | #求職 #AI工具 #轉職 | 05-知識與生活/求職AI使用指南 | https://www.threads.com/@chia.hsun301/post/DhEasgygvfO |
 | 2026-12-22 | 02-AI與工具教學 | 金字塔原理寫AI報告 | 只要在跟AI交代寫報告時加上金字塔原理，並配合5點結構規範，就能快速產出高品質且條理分明的報告。 | #AI技巧 #金字塔原理 #工作效率 | 02-AI與工具教學/金字塔原理寫AI報告 | https://www.threads.com/@aioldjoe/post/Dgl9vv6jZK7 |
 | 2026-12-22 | 03-行銷與商業 | 活動宣傳倒推時程表與宣傳策略 | 分享同一個活動宣傳至少6次的倒推時程表策略與提示詞，避免貼文被漏掉。 | #活動宣傳 #倒推時程表 | 03-行銷與商業/活動宣傳倒推時程表策略 | https://www.threads.com/@chia.hsun301/post/DgkSFwGD0HY |
+| 2026-12-22 | 02-AI與工具教學 | PandaBooth線上展示工具 | 作者分享花了兩週開發的線上模型展示小工具 PandaBooth | #PandaBooth #網頁工具 #同人展覽 #模型展示 | 02-AI與工具教學/PandaBooth線上展示工具 | https://www.threads.com/@pandapen.lalala/post/DghkGHeEnqS |
