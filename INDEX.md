@@ -22,3 +22,4 @@
 | 2026-12-22 | 設計與創作 | Adobe Fonts日文字型Neokuro | Adobe Fonts 全新推出的日文字型 Neokuro 已正式開放使用，非常適合製作應援小物，但漢字支援有限。 | #AdobeFonts #字型 #日文字型 #應援小物 | 01-設計與創作/20261222-111732-AdobeFonts日文字型Neokuro.md | https://www.threads.com/@chung.chenwei/post/DfZ_pBoDwNj |
 | 2026-12-22 | 02-AI與工具教學 | RuiC-card-skill | 這是一個來自 GitHub 的開源專案，提供卡片技能相關的技術整合與模組工具，適合開發者參考。 | #GitHub #開源專案 #AI工具 #前端開發 | 02-AI與工具教學/20261222-111923-RuiCcard-skill.md | https://github.com/HRuiCcc/RuiC-card-skill |
 | 2026-12-22 | 02-AI與工具教學 | JIZURA動態歌詞影片製作工具 | 在瀏覽器中把歌詞做成動態歌詞影片，並匯出 MP4 的免費線上工具。 | #網頁工具 #影片製作 #歌詞動畫 #開源工具 | 02-AI與工具教學/20261222-1119-JIZURA動態歌詞影片.md | https://852wa.github.io/JIZURA/zh-hant/ |
+| 2026-12-22 | 01-設計與創作 | らぶきゃら繪圖素材網站 | 專為喜愛角色創作的創作者提供插畫與漫畫製作所需的實用圖片、旋轉ポーズ與繪圖素材網站。 | #繪圖素材 #插畫創作 #角色設定 #網頁資源 | 01-設計與創作/20261222-115442-らぶきゃら繪圖素材網站.md | https://lovechara.work |
