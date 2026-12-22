@@ -6,5 +6,7 @@
   ],
   "showRibbon": true,
   "interfaceFontFamily": "",
-  "textFontFamily": ""
+  "textFontFamily": "",
+  "accentColor": "#796a95",
+  "baseFontSizeAction": true
 }
