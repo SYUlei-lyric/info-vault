@@ -48,7 +48,7 @@
 | 2026-10-27 | 07-繪圖資源庫/01-人物姿勢與解剖 | @spaniforce（韓推動作構圖模板） | 韓文推特動作構圖模板帳號，使用前請確認原作者標註與非商用規範。 | #繪圖 #構圖模板 #動作模板 #非商用 | 07-繪圖資源庫/01-人物姿勢與解剖/模板-spaniforce.md | https://twitter.com/spaniforce |
 | 2026-10-27 | 07-繪圖資源庫/01-人物姿勢與解剖 | @withpa_（韓推動作構圖模板） | 韓文推特動作構圖模板帳號，使用前請確認原作者標註與非商用規範。 | #繪圖 #構圖模板 #動作模板 #非商用 | 07-繪圖資源庫/01-人物姿勢與解剖/模板-withpa_.md | https://twitter.com/withpa_ |
 | 2026-10-27 | 07-繪圖資源庫/01-人物姿勢與解剖 | KawaiiSensei@絵のレシピ動画（推特） | 以短片形式分享人物繪畫小技巧與常見錯誤解析。 | #繪圖 #人物教學 #常見錯誤 #短片教學 | 07-繪圖資源庫/01-人物姿勢與解剖/KawaiiSensei.md | https://twitter.com/KawaiiSensei_jp |
-| 2026-10-27 | 07-繪圖資源庫/01-人物姿勢與解剖 | 下田人物速寫本（下田健太郎） | 下田健太郎老師免費發布的人物速寫技巧與教學文章。 | #繪圖 #人物教學 #速寫技巧 | 07-繪圖資源庫/01-人物姿勢與解剖/下田人物速寫本.md | https://note.com/asobizukuri/n/n9db4bb065158 |
+| 2026-10-27 | 07-繪圖資源庫/01-人物姿勢與解剖 | 下田人物速寫本（下田健太郎） | 下田健太郎老師免費發布的人物速寫技巧與教學文章。 | #繪圖 #人物教學 #速寫技巧 | 07-繪圖資源庫/01-人物姿勢與解剖/下田人物速寫本.md | https://note.com/asobizukuri |
 | 2026-10-27 | 07-繪圖資源庫/01-人物姿勢與解剖 | Takuya's KAKIKATA（推特） | 分享人物繪畫小技巧與常見錯誤解析。 | #繪圖 #人物教學 #常見錯誤 | 07-繪圖資源庫/01-人物姿勢與解剖/Takuyas-KAKIKATA.md | https://twitter.com/takuya_kakikata |
 | 2026-10-27 | 07-繪圖資源庫/01-人物姿勢與解剖 | 漫画素材工房（人體解剖與小技巧） | 人體解剖分析與人物繪畫小技巧，另提供英文版推特與 YouTube 頻道。 | #繪圖 #人體解剖 #人物教學 | 07-繪圖資源庫/01-人物姿勢與解剖/漫画素材工房.md | https://twitter.com/Manga_Materials |
 | 2026-10-27 | 07-繪圖資源庫/01-人物姿勢與解剖 | 타코작가 @taco1704（人體繪畫技巧） | 分享人體繪畫小技巧與注意事項，台灣亦有出版繁中書籍。 | #繪圖 #人體解剖 #人物教學 | 07-繪圖資源庫/01-人物姿勢與解剖/taco1704.md | https://twitter.com/taco1704 |
@@ -74,7 +74,7 @@
 | 2026-10-27 | 07-繪圖資源庫/03-背景素材與3D | 無料写真素材 東京デート | 以日本東京城鎮街頭景觀為主的免費可商用照片素材，免帳號直接下載。 | #繪圖 #背景素材 #日本街景 #照片圖庫 #免費可商用 | 07-繪圖資源庫/03-背景素材與3D/無料写真素材-東京デート.md | https://www.tokyo-date.net/ |
 | 2026-10-27 | 07-繪圖資源庫/03-背景素材與3D | 背景資料写真家かさこ（推特） | 每天上傳一張免費背景資料照片的日本攝影師帳號。 | #繪圖 #背景素材 #照片圖庫 #免費可商用 | 07-繪圖資源庫/03-背景素材與3D/背景資料写真家かさこ.md | https://twitter.com/haikeiphoto/ |
 | 2026-10-27 | 07-繪圖資源庫/03-背景素材與3D | Sketchfab（3D 模型庫） | 線上 3D 模型庫，可直接旋轉預覽；免費下載請勾選 Downloadable 並在 License 勾選 CC（仍須遵守各 CC 授權）。 | #繪圖 #3D模型 #背景素材 #CC授權 | 07-繪圖資源庫/03-背景素材與3D/Sketchfab.md | https://sketchfab.com/ |
-| 2026-10-27 | 07-繪圖資源庫/03-背景素材與3D | 台灣數位模型庫（TDAL） | 收錄台灣著名歷史建築物與文物的 3D 數位模型庫。 | #繪圖 #3D模型 #台灣建築 #背景素材 | 07-繪圖資源庫/03-背景素材與3D/台灣數位模型庫.md | https://tdal.culture.tw/index.html |
+| 2026-10-27 | 07-繪圖資源庫/03-背景素材與3D | 台灣數位模型庫（TDAL） | 收錄台灣著名歷史建築物與文物的 3D 數位模型庫。 | #繪圖 #3D模型 #台灣建築 #背景素材 | 07-繪圖資源庫/03-背景素材與3D/台灣數位模型庫.md | https://tdal.tw/ |
 | 2026-10-27 | 07-繪圖資源庫/03-背景素材與3D | Poly Haven | 免費高品質 3D 物件、材質與 HDRI 資源，3D 模型可直接線上預覽旋轉。 | #繪圖 #3D模型 #材質貼圖 #免費可商用 | 07-繪圖資源庫/03-背景素材與3D/Poly-Haven.md | https://polyhaven.com/ |
 | 2026-10-27 | 07-繪圖資源庫/03-背景素材與3D | Plaid Maker（格紋產生器） | 線上自訂格紋產生器，也可直接使用其他創作者做好的格紋。 | #繪圖 #格紋 #花紋素材 #線上工具 #免費 | 07-繪圖資源庫/03-背景素材與3D/Plaid-Maker.md | https://www.plaidmaker.com/make/#colors=FFFFFF&twill=1x1&x_mirror=0&x_str=1x1&y_mirror=0&y_str= |
 | 2026-10-27 | 07-繪圖資源庫/03-背景素材與3D | Tartan Maker（蘇格蘭紋產生器） | 線上蘇格蘭格紋產生器，也有社群做好的紋樣可選用。 | #繪圖 #格紋 #花紋素材 #線上工具 #免費 | 07-繪圖資源庫/03-背景素材與3D/Tartan-Maker.md | http://www.tartanmaker.com/ |
@@ -82,7 +82,7 @@
 | 2026-10-27 | 07-繪圖資源庫/03-背景素材與3D | @duzulek（去背 PNG 素材） | DeviantArt 創作者分享的各類去背 PNG 素材，含植物、動物、雪、火焰等。 | #繪圖 #PNG素材 #特效素材 #植物動物 | 07-繪圖資源庫/03-背景素材與3D/duzulek.md | https://www.deviantart.com/duzulek |
 | 2026-10-27 | 07-繪圖資源庫/03-背景素材與3D | @くろま 免費素材（FANBOX） | 提供筆刷與圖樣素材等免費下載，另有付費素材。 | #繪圖 #筆刷 #圖樣素材 | 07-繪圖資源庫/03-背景素材與3D/くろま免費素材.md | https://chroma.fanbox.cc/tags/%E3%83%95%E3%83%AA%E3%83%BC%E7%B4%A0%E6%9D%90 |
 | 2026-10-27 | 07-繪圖資源庫/03-背景素材與3D | FBRUSHES（Photoshop 免費筆刷） | 收集大量 Photoshop 免費筆刷下載的素材網站。 | #繪圖 #筆刷 #Photoshop #免費 | 07-繪圖資源庫/03-背景素材與3D/FBRUSHES.md | https://fbrushes.com/ |
-| 2026-10-27 | 07-繪圖資源庫/03-背景素材與3D | PHOTOSHOPVIP（免費素材與設計資源） | 偏向平面設計與繪圖素材，收錄大量免費字型、PS 筆刷、設計素材與工具整理文章。 | #繪圖 #筆刷 #設計素材 #字型 | 07-繪圖資源庫/03-背景素材與3D/PHOTOSHOPVIP.md | https://photoshopvip.net/freebies |
+| 2026-10-27 | 07-繪圖資源庫/03-背景素材與3D | PHOTOSHOPVIP（免費素材與設計資源） | 偏向平面設計與繪圖素材，收錄大量免費字型、PS 筆刷、設計素材與工具整理文章。 | #繪圖 #筆刷 #設計素材 #字型 | 07-繪圖資源庫/03-背景素材與3D/PHOTOSHOPVIP.md | https://photoshopvip.net/category/freebies |
 | 2026-10-27 | 07-繪圖資源庫/03-背景素材與3D | CSP 愛用素材整理（@雨謙大大） | 雨謙大大整理分享的個人愛用 CLIP STUDIO PAINT 素材清單。 | #繪圖 #CSP素材 #筆刷 #中文推薦 | 07-繪圖資源庫/03-背景素材與3D/CSP愛用素材整理-雨謙.md | https://www.facebook.com/yuqian88212/posts/pfbid0M4r39ar6QzuyXzdbJA7FU7yAYJoWDqw2Hrd4XXXjU2UVqwhoaA5auxRgnFurmmtel |
 | 2026-10-27 | 07-繪圖資源庫/03-背景素材與3D | Deleted Assets（CSP 已刪除素材整理） | 社群整理的 CLIP STUDIO PAINT ASSETS 上已下架刪除的素材備份資訊。 | #繪圖 #CSP素材 #素材備份 | 07-繪圖資源庫/03-背景素材與3D/Deleted-Assets-CSP.md | https://rentry.org/csp_deleted |
 | 2026-10-27 | 07-繪圖資源庫/04-透視建築與CSP教學 | 透視廚（@BOSS翎 透視教學） | @BOSS翎 大大專放透視相關知識與 Tips 的噗浪帳號，另有完整透視噗集中串。 | #繪圖 #透視 #場景 #中文教學 | 07-繪圖資源庫/04-透視建築與CSP教學/透視廚-BOSS翎.md | https://www.plurk.com/Ling_Z |
@@ -116,7 +116,7 @@
 | 2026-10-27 | 07-繪圖資源庫/05-繪圖工具與頻道 | 效果線．網點產生器（koukasen） | 線上製作漫畫效果線與網點的輔助工具。 | #繪圖 #漫畫工具 #效果線 #網點 #線上工具 | 07-繪圖資源庫/05-繪圖工具與頻道/效果線網點產生器-koukasen.md | https://tools.oyasumi-gamedev.com/koukasen/ |
 | 2026-10-27 | 07-繪圖資源庫/05-繪圖工具與頻道 | 轉轉路米斯（角色頭型 3D 一致性工具） | 匯入角色的臉來調整頭型比例並匯出 3D 檔，協助作畫時維持角色臉型一致性。 | #繪圖 #頭部 #3D工具 #角色一致性 #線上工具 | 07-繪圖資源庫/05-繪圖工具與頻道/轉轉路米斯-loomis-head.md | https://nebu-apps.nebu5963.workers.dev/loomis-head/ |
 | 2026-10-27 | 07-繪圖資源庫/05-繪圖工具與頻道 | Settei Dreams（動畫設定集圖庫） | 收錄大量日本動畫美術公式與人物設定集資料（請注意版權規範，僅供學習研究）。 | #繪圖 #動畫設定集 #角色設計 #參考資料 | 07-繪圖資源庫/05-繪圖工具與頻道/Settei-Dreams.md | https://setteidreams.net/ |
-| 2026-10-27 | 07-繪圖資源庫/05-繪圖工具與頻道 | 齋藤直葵插圖頻道（YouTube） | 分享繪畫小技巧、構圖、配色、經營心法與心路歷程，多有中文字幕（翻譯準確度約 7～8 成）。 | #繪圖 #YouTube頻道 #構圖配色 #營運心法 | 07-繪圖資源庫/05-繪圖工具與頻道/YT-齋藤直葵.md | https://www.youtube.com/c/saito_naoki |
+| 2026-10-27 | 07-繪圖資源庫/05-繪圖工具與頻道 | 齋藤直葵插圖頻道2（YouTube） | 分享繪畫小技巧、構圖、配色、經營心法與心路歷程，多有中文字幕（翻譯準確度約 7～8 成）。 | #繪圖 #YouTube頻道 #構圖配色 #營運心法 | 07-繪圖資源庫/05-繪圖工具與頻道/YT-齋藤直葵.md | https://www.youtube.com/@saitonaoki2 |
 | 2026-10-27 | 07-繪圖資源庫/05-繪圖工具與頻道 | Sinix Design（YouTube） | 推薦 Anatomy Quick Tips 系列，涵蓋各部位簡明解剖講解與上色應用。 | #繪圖 #YouTube頻道 #人體解剖 #上色教學 | 07-繪圖資源庫/05-繪圖工具與頻道/YT-Sinix-Design.md | https://www.youtube.com/user/sinixdesign |
 | 2026-10-27 | 07-繪圖資源庫/05-繪圖工具與頻道 | Marco Bucci（YouTube） | 精闢講解繪畫基本理論與色彩光影，大推 10 Minutes to Better Painting 與環境光陰影兩部深度教學。 | #繪圖 #YouTube頻道 #色彩學 #光影陰影 #大推 | 07-繪圖資源庫/05-繪圖工具與頻道/YT-Marco-Bucci.md | https://www.youtube.com/user/marcobucci/videos |
 | 2026-10-27 | 07-繪圖資源庫/05-繪圖工具與頻道 | Proko（YouTube） | 部分影片含中文字幕，主打專業人體各部位解剖講解與藝術家訪談分享。 | #繪圖 #YouTube頻道 #人體解剖 | 07-繪圖資源庫/05-繪圖工具與頻道/YT-Proko.md | https://www.youtube.com/c/ProkoTV/videos |
