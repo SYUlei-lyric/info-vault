@@ -13,6 +13,11 @@ on:
       - '05-知識與生活/**/*.md'
       - '06-靈感待研究/**/*.md'
       - '07-繪圖資源庫/**/*.md'
+      - '99-System/scripts/auto_snapshot.py'
+      - '.github/workflows/auto-snapshot.yml'
+  schedule:
+    # 每天台灣時間 03:00 自動巡檢一次未處理的缺圖筆記
+    - cron: '0 19 * * *'
   workflow_dispatch:
     inputs:
       mode:
@@ -34,7 +39,7 @@ concurrency:
 jobs:
   snapshot:
     runs-on: ubuntu-latest
-    if: ${{ github.event_name == 'workflow_dispatch' || !startsWith(github.event.head_commit.message, '[auto-snapshot]') }}
+    if: ${{ github.event_name != 'push' || !startsWith(github.event.head_commit.message, '[auto-snapshot]') }}
     steps:
       - name: 檢出倉庫
         uses: actions/checkout@v4
@@ -57,6 +62,8 @@ jobs:
         run: |
           if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
             python 99-System/scripts/auto_snapshot.py --mode "${{ inputs.mode }}"
+          elif [ "${{ github.event_name }}" = "schedule" ] || [ ! -f "99-System/snapshot-state.json" ]; then
+            python 99-System/scripts/auto_snapshot.py --mode missing_new
           else
             python 99-System/scripts/auto_snapshot.py --mode changed --base "${{ github.event.before }}"
           fi
