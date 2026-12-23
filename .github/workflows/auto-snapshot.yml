@@ -1,0 +1,77 @@
+name: 自動補齊畫面快照
+
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - '00-Inbox/**/*.md'
+      - '01-設計與創作/**/*.md'
+      - '02-AI與工具教學/**/*.md'
+      - '03-行銷與商業/**/*.md'
+      - '04-同人週邊製作與攤位資源/**/*.md'
+      - '05-知識與生活/**/*.md'
+      - '06-靈感待研究/**/*.md'
+      - '07-繪圖資源庫/**/*.md'
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: '掃描模式（missing_new=只補尚未處理的新缺圖筆記；retry_all=全庫重試全部缺圖筆記）'
+        required: true
+        default: 'missing_new'
+        type: choice
+        options:
+          - missing_new
+          - retry_all
+
+permissions:
+  contents: write
+
+concurrency:
+  group: auto-snapshot-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  snapshot:
+    runs-on: ubuntu-latest
+    if: ${{ github.event_name == 'workflow_dispatch' || !startsWith(github.event.head_commit.message, '[auto-snapshot]') }}
+    steps:
+      - name: 檢出倉庫
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: 設定 Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: 安裝圖片壓縮與網頁截圖套件
+        run: |
+          python -m pip install --upgrade pip
+          pip install pillow requests beautifulsoup4 playwright
+          playwright install --with-deps chromium
+          sudo apt-get update && sudo apt-get install -y --no-install-recommends fonts-noto-cjk || true
+
+      - name: 執行自動補圖腳本
+        run: |
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
+            python 99-System/scripts/auto_snapshot.py --mode "${{ inputs.mode }}"
+          else
+            python 99-System/scripts/auto_snapshot.py --mode changed --base "${{ github.event.before }}"
+          fi
+
+      - name: 提交並推送補好的快照
+        run: |
+          git config user.name "info-vault-bot"
+          git config user.email "actions@github.com"
+          git add assets/ 99-System/snapshot-log.md 99-System/snapshot-state.json \
+            00-Inbox/ 01-設計與創作/ 02-AI與工具教學/ 03-行銷與商業/ \
+            04-同人週邊製作與攤位資源/ 05-知識與生活/ 06-靈感待研究/ 07-繪圖資源庫/
+          if git diff --cached --quiet; then
+            echo "沒有新的快照變更需要推送。"
+            exit 0
+          fi
+          git commit -m "[auto-snapshot] 自動補齊畫面快照"
+          git pull --rebase origin main
+          git push origin main
